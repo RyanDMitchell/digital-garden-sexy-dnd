@@ -45,7 +45,7 @@ Criminals might seem like villains on the surface, and many of them are villaino
 |----------|-------------------|
 | 1 | I always have a plan for when things go wrong. |
 | 2 | I am always calm, no matter what the situation. I never raise my voice or let my emotions control me. |
-| 3 | The first thing I do in a new place is note the locations of everything valuableâ€”or where such things could be hidden. |
+| 3 | The first thing I do in a new place is note the locations of everything valuable"”or where such things could be hidden. |
 | 4 | I would rather make a new friend than a new enemy. |
 | 5 | I am incredibly slow to trust. Those who seem the fairest often have the most to hide. |
 | 6 | I don't pay attention to the risks in a situation. Never tell me the odds. |
@@ -89,5 +89,6 @@ Criminals might seem like villains on the surface, and many of them are villaino
 | 3 | If there's a plan, I'll forget it. If I don't forget it, I'll ignore it. |
 | 4 | I have a 'tell' that reveals when I'm lying. |
 | 5 | I turn tail and run when things look bad. |
-| 6 | An innocent person is in prison for a crime that I committed. I'm okay with that. |
-^flaw
+| 6 | An innocent person is in prison for a crime that I committed. I'm okay with that. |{ #flaw}
+
+

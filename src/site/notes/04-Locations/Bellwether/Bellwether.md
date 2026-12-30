@@ -26,8 +26,33 @@ Motto: "Good Land. Honest Trade. Long Memories."
 
 ### Location
 Between Neverwinter and Phandalin, on a minor trade route connecting to the Triboar Trail.
-![BellwetherMap.png\|800](/img/user/z_assets/Maps/BellwetherMap.png)
-![z_assets/Locations/Bellwether/BellwetherMap.png](/img/user/z_assets/Locations/Bellwether/BellwetherMap.png)
+![z_assets/Maps/BellwetherMap.png\|800](/img/user/z_assets/Maps/BellwetherMap.png)
+
+### Town Map
+
+```zoommap
+imageBases:
+  - path: z_assets/Locations/Bellwether/BellwetherMap.png
+    name: Bellwether
+markers: bellwether.markers.json
+markerLayers:
+  - Default
+minZoom: 0.1
+maxZoom: 8
+wrap: false
+responsive: false
+width: 100%
+height: 600px
+resizable: false
+resizeHandle: native
+render: dom
+imageRendering: auto
+id: map-bellwether-town
+view:
+  zoom: 0.55
+  centerX: 0.5
+  centerY: 0.5
+```
 
 ## Notable NPCs
 
@@ -41,7 +66,7 @@ Between Neverwinter and Phandalin, on a minor trade route connecting to the Trib
 - **[[03-NPCs/Bellwether/Tobin Quickfoot\|Tobin Quickfoot]]** *(Travelling trader)* - Moves unusual goods through Bellwether and the [[04-Locations/Bellwether/Woolmarket\|Woolmarket]].
 - **[[03-NPCs/Bellwether/Vera Nightshade\|Vera Nightshade]]** *(Information broker)* - Watches [[03-NPCs/Bellwether/Father Aldous\|Father Aldous]] and seeks something in the [[04-Locations/Bellwether/Church Catacombs\|Church Catacombs]].
 - **[[03-NPCs/Bellwether/Finnian Silverstring\|Finnian Silverstring]]** *(Travelling bard)* - Pursues clues in an old song linked to Mike the Magnificent.
-- **[[03-NPCs/Bellwether/Hems Pissworth\|Hems Pissworth]]** *(Retired mercenary / Golden Ram Inn)* - Drinks at the [[04-Locations/Bellwether/Golden Ram Inn\|Golden Ram Inn]] and helps local people.
+- **[[03-NPCs/Spare/Hems Pissworth\|Hems Pissworth]]** *(Retired mercenary / Golden Ram Inn)* - Drinks at the [[04-Locations/Bellwether/Golden Ram Inn\|Golden Ram Inn]] and helps local people.
 
 ## Points of Interest
 

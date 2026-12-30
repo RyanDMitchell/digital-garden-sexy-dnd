@@ -63,7 +63,7 @@ A folk hero is one of the common people, for better or for worse. Most folk hero
 | 1 | Respect. People deserve to be treated with dignity and respect. (Good) |
 | 2 | Fairness. No one should get preferential treatment before the law, and no one is above the law. (Lawful) |
 | 3 | Freedom. Tyrants must not be allowed to oppress the people. (Chaotic) |
-| 4 | Might. If I become strong, I can take what I wantâ€”what I deserve. (Evil) |
+| 4 | Might. If I become strong, I can take what I want"”what I deserve. (Evil) |
 | 5 | Sincerity. There's no good in pretending to be something I'm not. (Neutral) |
 | 6 | Destiny. Nothing and no one can steer me away from my higher calling. (Any) |{ #ideal}
 
@@ -91,5 +91,6 @@ A folk hero is one of the common people, for better or for worse. Most folk hero
 | 3 | The people who knew me when I was young know my shameful secret, so I can never go home again. |
 | 4 | I have a weakness for the vices of the city, especially hard drink. |
 | 5 | Secretly, I believe that things would be better if I were a tyrant lording over the land. |
-| 6 | I have trouble trusting in my allies. |
-^flaw
+| 6 | I have trouble trusting in my allies. |{ #flaw}
+
+

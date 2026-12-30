@@ -24,7 +24,7 @@
 
 > Those who destroy knowledge, with [[atlas/Miscellaneous/Ink\|ink]], fire, or sword, are themselves destroyed.
 >
-> â€” Candlekeep's one absolute rule.
+> "” Candlekeep's one absolute rule.
 
 ## Description
 ![A follower of Oghma on a giant eagle, flying over Candlekeep.|400](https://static.wikia.nocookie.net/forgottenrealms/images/5/51/Candlekeep2.jpg)
@@ -78,7 +78,7 @@ Along with the wards, the keep was even protected by a singular *mythal*, referr
 ## Activities
 > ...so sayeth the wise Alaundo.
 >
-> â€” *Ending of many lines of the Endless Chant.*
+> "” *Ending of many lines of the Endless Chant.*
 
 ![The interior of the Great Library of Candlekeep.|400](https://static.wikia.nocookie.net/forgottenrealms/images/3/34/Candlekeep_interior-5e.jpg)
 
@@ -149,7 +149,7 @@ In addition to these buildings the keep housed a warehouse, several granaries, a
 ![Researchers at Candlekeep.|400](https://static.wikia.nocookie.net/forgottenrealms/images/b/b8/Candlekeep_research-5e.jpg)
 > *Oh... this reminds me so much of Candlekeep. Dusty old tomes all over, bookcases nearly spilling. It's...like we never left...*
 >
-> â€” [[atlas/Characters/Wizards & Mages/Imoen\|Imoen]]
+> "” [[atlas/Characters/Wizards & Mages/Imoen\|Imoen]]
 
 Scholars of all races and backgrounds, even those from other [[atlas/Places/Planes/Cosmology\|planes of existence]], were granted a place in Candlekeep, so long as they abided by the Orders of Accordance. The Avowed counted [[compendium/races/human\|Human]]s, [[compendium/races/tiefling\|tiefling]]s, [[compendium/races/dragonborn\|dragonborn]], and even [[atlas/Creatures/Monsters/Githzerai\|githzerai]] among its members, and at least one [[atlas/Creatures/Dwarves/Ogre\|ogre]] scholar was granted residence within the keep's walls. There were even a small number of [[atlas/Creatures/Fiends/Modron\|modron]]s granted safe harbor in Candlekeep, far away from their home plane of [[atlas/Places/Planes/Mechanus\|Mechanus]].
 
@@ -192,3 +192,4 @@ The subterranean vaults guarded by the [[atlas/Creatures/Monsters/Ghost\|ghost]]
 ![A depiction of Candlekeep from Spellfire: Master the Magic.|400](https://static.wikia.nocookie.net/forgottenrealms/images/0/02/Candlekeep_spellfire.png)
 
 ![An overview map of Candlekeep from Candlekeep Mysteries.|400](https://static.wikia.nocookie.net/forgottenrealms/images/e/e1/Candlekeep_map_-_Candlekeep_Mysteries.jpg)
+

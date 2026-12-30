@@ -10,11 +10,11 @@
 - **Tool Proficiencies.** [[compendium/items/disguise-kit\|Disguise kit]], one type of musical instrument  
 - **Equipment.** An inexpensive but unusual weapon, such as a [[compendium/items/trident\|trident]] or [[compendium/items/net\|net]] (one of your choice), the favor of an admirer (love letter, lock of hair, or trinket), [[compendium/items/costume-clothes\|costume clothes]], and a belt [[compendium/items/pouch\|pouch]] containing 15 gp  
 
-A gladiator is as much an entertainer as any minstrel or circus performer, trained to make the arts of combat into a spectacle the crowd can enjoy. This kind of flashy combat is your entertainer routine, though you might also have some skills as a tumbler or actor. Using your By Popular Demand feature, you can find a place to perform in any place that features combat for entertainmentâ€“perhaps a gladiatorial arena or secret pit fighting club. You can replace the musical instrument in your equipment package with an inexpensive but unusual weapon, such as a trident or net.
+A gladiator is as much an entertainer as any minstrel or circus performer, trained to make the arts of combat into a spectacle the crowd can enjoy. This kind of flashy combat is your entertainer routine, though you might also have some skills as a tumbler or actor. Using your By Popular Demand feature, you can find a place to perform in any place that features combat for entertainment"“perhaps a gladiatorial arena or secret pit fighting club. You can replace the musical instrument in your equipment package with an inexpensive but unusual weapon, such as a trident or net.
 
 ## Feature: By Popular Demand
 
-You can always find a place to perform in any place that features combat for entertainmentâ€”perhaps a gladiatorial arena or secret pit fighting club. At such a place, you receive free lodging and food of a modest or comfortable standard (depending on the quality of the establishment), as long as you perform each night. In addition, your performance makes you something of a local figure. When strangers recognize you in a town where you have performed, they typically take a liking to you.
+You can always find a place to perform in any place that features combat for entertainment"”perhaps a gladiatorial arena or secret pit fighting club. At such a place, you receive free lodging and food of a modest or comfortable standard (depending on the quality of the establishment), as long as you perform each night. In addition, your performance makes you something of a local figure. When strangers recognize you in a town where you have performed, they typically take a liking to you.
 
 ## Specialty
 
@@ -91,5 +91,6 @@ Successful entertainers have to be able to capture and hold an audience's attent
 | 3 | A scandal prevents me from ever going home again. That kind of trouble seems to follow me around. |
 | 4 | I once satirized a noble who still wants my head. It was a mistake that I will likely repeat. |
 | 5 | I have trouble keeping my true feelings hidden. My sharp tongue lands me in trouble. |
-| 6 | Despite my best efforts, I am unreliable to my friends. |
-^flaw
+| 6 | Despite my best efforts, I am unreliable to my friends. |{ #flaw}
+
+

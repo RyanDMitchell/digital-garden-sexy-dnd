@@ -124,14 +124,14 @@ On [[atlas/Places/Roads & Paths/Kythorn 23\|Kythorn 23]]rd, the , a plague known
 - Temple of Helm, a major place of worship for the devotees of [[atlas/Deities & Religion/Helm\|Helm]].
 - Temple of Silvanus, a major temple of [[atlas/Deities & Religion/Silvanus\|Silvanus]].
 - The Sacellum of Slumbering Fire, a prominent temple dedicated to [[atlas/Deities & Religion/Talos\|Talos]] at the base of the volcanic Mount Ugruth.
-- Scaled Halls of Varae, an ancient temple to [[atlas/Deities & Religion/Varae\|Varae]] deep in the catacombs underneath Hlondeth, built in [[atlas/Places/Settlements/255 DR\|â€“255 DR]].
+- Scaled Halls of Varae, an ancient temple to [[atlas/Deities & Religion/Varae\|Varae]] deep in the catacombs underneath Hlondeth, built in [[atlas/Places/Settlements/255 DR\|"“255 DR]].
 - The city held several shrines, including places of worship of [[atlas/Deities & Religion/Eldath\|Eldath]] and [[atlas/Deities & Religion/Lliira\|Lliira]]. The city also contained [[atlas/Places/Buildings/Shrine to Saint Aganna\|a ruined shrine]] to [[atlas/Characters/Priests & Paladins/Aganna\|Saint Aganna]] of Ilmater.
 - Although not a formal temple, the [[atlas/Organizations/Church of Ilmater\|Church of Ilmater]] ran an orphanage within the city, where a young [[atlas/Characters/Rulers & Nobles/Arvin\|Arvin]] grew up.
 
 ## Inhabitants
 ![415x415px|400](https://static.wikia.nocookie.net/forgottenrealms/images/e/ec/Hlondeth_cult_of_the_dragon.png)
 ### Notable Organizations
-- [[atlas/Organizations/Coiled Cabal\|Coiled Cabal]] had a power base located in the city of Hlondeth in a place called Semoravâ€™s Tower.
+- [[atlas/Organizations/Coiled Cabal\|Coiled Cabal]] had a power base located in the city of Hlondeth in a place called Semorav's Tower.
 - [[atlas/Organizations/Cult of the Dragon\|Cult of the Dragon]], maintained an active cell in the city of Hlondeth in the late 14th century DR.
 - [[atlas/Creatures/Monsters/Extaminaar\|Extaminaar]], were snake-blooded rogues and infiltrators of House Extaminos who spread their activities of subtefuge acros many of the cities of [[FaerÃ»n\|FaerÃ»n]].
 - [[atlas/Organizations/Graycloak's Wolves\|Graycloak's Wolves]], an adventuring company active *circa* 1343 DR.
@@ -153,3 +153,5 @@ On [[atlas/Places/Roads & Paths/Kythorn 23\|Kythorn 23]]rd, the , a plague known
 ![A map of Vilhon Reach circa late 14th century DR.|400](https://static.wikia.nocookie.net/forgottenrealms/images/a/a6/Hlondeth.png)
 
 ![A map of Hlondeth featured in Venom's Taste in the year 1373 DR.|400](https://static.wikia.nocookie.net/forgottenrealms/images/5/53/Hlondeth_city_map.png)
+
+

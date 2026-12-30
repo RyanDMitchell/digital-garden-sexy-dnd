@@ -14,7 +14,7 @@ You sailed on a seagoing vessel for years. In that time, you faced down mighty s
 
 Discuss the nature of the ship you previously sailed with your Dungeon Master. Was it a merchant ship, a naval vessel, a ship of discovery, or a pirate ship? How famous (or infamous) is it? Is it widely traveled? Is it still sailing, or is it missing and presumed lost with all hands?
 
-What were your duties on boardâ€“boatswain, captain, navigator, cook, or some other position? Who were the captain and first mate? Did you leave your ship on good terms with your fellows, or on the run?
+What were your duties on board"“boatswain, captain, navigator, cook, or some other position? Who were the captain and first mate? Did you leave your ship on good terms with your fellows, or on the run?
 
 ## Feature: Ship's Passage
 
@@ -45,7 +45,7 @@ Sailors can be a rough lot, but the responsibilities of life on a ship make them
 |----------|-------|
 | 1 | Respect. The thing that keeps a ship together is mutual respect between captain and crew. (Good) |
 | 2 | Fairness. We all do the work, so we all share in the rewards. (Lawful) |
-| 3 | Freedom. The sea is freedomâ€”the freedom to go anywhere and do anything. (Chaotic) |
+| 3 | Freedom. The sea is freedom"”the freedom to go anywhere and do anything. (Chaotic) |
 | 4 | Mastery. I'm a predator, and the other ships on the sea are my prey. (Evil) |
 | 5 | People. I'm committed to my crewmates, not to ideals. (Neutral) |
 | 6 | Aspiration. Someday, I'll own my own ship and chart my own destiny. (Any) |{ #ideal}
@@ -57,7 +57,7 @@ Sailors can be a rough lot, but the responsibilities of life on a ship make them
 | dice: d6 | Bond |
 |----------|------|
 | 1 | I'm loyal to my captain first, everything else second. |
-| 2 | The ship is most importantâ€”crewmates and captains come and go. |
+| 2 | The ship is most important"”crewmates and captains come and go. |
 | 3 | I'll always remember my first ship. |
 | 4 | In a harbor town, I have a paramour whose eyes nearly stole me from the sea. |
 | 5 | I was cheated out of my fair share of the profits, and I want to get my due. |
@@ -74,5 +74,6 @@ Sailors can be a rough lot, but the responsibilities of life on a ship make them
 | 3 | Once someone questions my courage, I never back down no matter how dangerous the situation. |
 | 4 | Once I start drinking, it's hard for me to stop. |
 | 5 | I can't help but pocket loose coins and other trinkets I come across. |
-| 6 | My pride will probably lead to my destruction. |
-^flaw
+| 6 | My pride will probably lead to my destruction. |{ #flaw}
+
+

@@ -141,7 +141,7 @@ If the characters are respectful and polite, Agatha can be persuaded to help the
 
 If the characters ask about Bowgentle's spellbook, Agatha tells them that she traded the book to a necromancer named Tsernoth from the city of Iriaebor more than a hundred years ago. She does not know what became of the book afterward. Her answer is truthful, and it is all the information Sister Garaele needs for the Harpers to resume their search.
 
-The characters might instead choose to ask Agatha about something elseâ€”for example, the location of Cragmaw Castle, the location of Wave Echo Cave, the identity of the Black Spider, or Hamun Kost's question about Old Owl Well (see that section). Agatha is well informed and a capable diviner, so she can answer almost any single question pertaining to the adventure that the characters think to ask. However, the banshee answers only one question, so the characters should choose it carefully.
+The characters might instead choose to ask Agatha about something else"”for example, the location of Cragmaw Castle, the location of Wave Echo Cave, the identity of the Black Spider, or Hamun Kost's question about Old Owl Well (see that section). Agatha is well informed and a capable diviner, so she can answer almost any single question pertaining to the adventure that the characters think to ask. However, the banshee answers only one question, so the characters should choose it carefully.
 
 ### Awarding Experience Points
 
@@ -200,7 +200,7 @@ Divide 800 XP equally among the characters if the party defeats Hamun Kost and h
 
 Near the place where the Neverwinter River emerges from Neverwinter Wood stands the abandoned village of Thundertree. Once, this was a prosperous community on the outskirts of the forest, wealthy from the work of its woodcutters and trappers. Then thirty years ago, the eruption of Mount Hotenow to the north devastated Thundertree. In the wake of the natural disaster, a plague of strange zombies swept over the area, killing or driving off those who survived the eruption.
 
-Though most of the zombies have long since crumbled to dust, strange magic permeating the area has mutated the local vegetation into new and dangerous forms. Few people dare to venture into the ruined village now, and those who do so seldom stay longâ€”with two notable exceptions. The druid Reidoth (see 4) visits Thundertree from time to time, keeping a wary eye on its dangers. Cultists have also arrived recently (see 13) to treat with a dragon that claims Thundertree as its domain (see 7).
+Though most of the zombies have long since crumbled to dust, strange magic permeating the area has mutated the local vegetation into new and dangerous forms. Few people dare to venture into the ruined village now, and those who do so seldom stay long"”with two notable exceptions. The druid Reidoth (see 4) visits Thundertree from time to time, keeping a wary eye on its dangers. Cultists have also arrived recently (see 13) to treat with a dragon that claims Thundertree as its domain (see 7).
 
 As the party approaches the ruins, read the following:
 
@@ -284,7 +284,7 @@ This was formerly the Brown Horse, a tavern renowned for its excellent ale.
 
 
 
-Four [[compendium/bestiary/undead/ash-zombie-lmop\|ash zombies]] (see the "Ash Zombies" sidebar) lurk in the shadows in this building, slumped against the walls or under the bar. When living creatures enter, the zombies groan and stir, slowly climbing to their feet (spending half their speed to do soâ€”see the "Being Prone" section in the rulebook). They pursue any characters they see, attacking until destroyed.
+Four [[compendium/bestiary/undead/ash-zombie-lmop\|ash zombies]] (see the "Ash Zombies" sidebar) lurk in the shadows in this building, slumped against the walls or under the bar. When living creatures enter, the zombies groan and stir, slowly climbing to their feet (spending half their speed to do so"”see the "Being Prone" section in the rulebook). They pursue any characters they see, attacking until destroyed.
 
 The eastern half of the building is the old common room, while the western portion held the kitchens and the brewer's vats. Huge wooden tuns stand to the west, and a faint smell of yeast still permeates the air. The ale is long gone.
 
@@ -312,7 +312,7 @@ When Reidoth visits Thundertree, this is where he makes camp.
 
 
 
-Reidoth is adept at staying away from the ash zombies that overrun the village, as well as avoiding the area's mutated plants. He knows that dangerous spiders lurk in the ruins at the base of the hill, and he suspects that someone is hiding out on the eastern side of townâ€”he's seen "folk in black masks and cloaks" (the cultists) skulking around. However, he is currently most concerned by the fact that a green dragon has moved into the tower (7) since the last time he was here. He warns the characters of all these threats, and suggests that they leave Thundertree before they get themselves killed.
+Reidoth is adept at staying away from the ash zombies that overrun the village, as well as avoiding the area's mutated plants. He knows that dangerous spiders lurk in the ruins at the base of the hill, and he suspects that someone is hiding out on the eastern side of town"”he's seen "folk in black masks and cloaks" (the cultists) skulking around. However, he is currently most concerned by the fact that a green dragon has moved into the tower (7) since the last time he was here. He warns the characters of all these threats, and suggests that they leave Thundertree before they get themselves killed.
 
 ### Developments
 
@@ -386,7 +386,7 @@ A [[compendium/bestiary/dragon/young-green-dragon\|young green dragon]] named [[
 
 ### Tower
 
-The dragon lives in the towerâ€”a single room with a 40-foot-high ceiling. A 5-foot-wide staircase circles the interior, rising to the now-opened rooftop that allows the dragon easy access to its new home. Heavy wooden beams and stair supports crisscross the tower interior.
+The dragon lives in the tower"”a single room with a 40-foot-high ceiling. A 5-foot-wide staircase circles the interior, rising to the now-opened rooftop that allows the dragon easy access to its new home. Heavy wooden beams and stair supports crisscross the tower interior.
 
 [[compendium/bestiary/npc/venomfang-lmop\|Venomfang]] does not want to give up such a promising lair, but if the characters reduce the dragon to half its hit points, it climbs to the top of the tower and flies off to fight another day.
 
@@ -414,9 +414,9 @@ This smithy was abandoned long ago.
 
 
 
-Two [[compendium/bestiary/undead/ash-zombie-lmop\|ash zombies]] (see the "Ash Zombies" sidebar) are slumped on the floor. When the characters enter, the monsters climb to their feet (spending half their speed to do soâ€”see the "Being Prone" section in chapter 2 of the rulebook). Then they attack. When the zombies have caught sight of the characters, they pursue them no matter where they go.
+Two [[compendium/bestiary/undead/ash-zombie-lmop\|ash zombies]] (see the "Ash Zombies" sidebar) are slumped on the floor. When the characters enter, the monsters climb to their feet (spending half their speed to do so"”see the "Being Prone" section in chapter 2 of the rulebook). Then they attack. When the zombies have caught sight of the characters, they pursue them no matter where they go.
 
-A variety of old toolsâ€”tongs, bellows, hammers, and a pair of iron anvilsâ€”are scattered around the interior of this building.
+A variety of old tools"”tongs, bellows, hammers, and a pair of iron anvils"”are scattered around the interior of this building.
 
 ### Awarding Experience Points
 
@@ -526,7 +526,7 @@ Divide 150 XP equally among the characters if the party defeats or drives away t
 
 This crag is a prominent landmark in the rugged hills northeast of the Sword Mountains, and is easily visible from twenty miles away. People traveling along the Triboar Trail in the vicinity of Conyberry catch glimpses of Wyvern Tor to the south as they go. The tor was formerly the home of a large and dangerous nest of wyverns, but a band of bold adventurers dealt with the monsters years ago. Though the wyverns never returned, other creatures lair here from time to time. Wyvern Tor's current squatters include a band of orcs and their ogre ally.
 
-The orcs are scouts of the Many Arrows tribe. These orcs often roam into the more civilized areas of the North, spying out human settlements, waylaying travelers, and looting and plundering as opportunities present themselves. Stories of new settlers near Phandalin and renewed traffic along the old Triboar Trail drew this band to the area. Their leader is Brughor Axe-Biterâ€”a savage brute who is more interested in murdering and looting than scouting.
+The orcs are scouts of the Many Arrows tribe. These orcs often roam into the more civilized areas of the North, spying out human settlements, waylaying travelers, and looting and plundering as opportunities present themselves. Stories of new settlers near Phandalin and renewed traffic along the old Triboar Trail drew this band to the area. Their leader is Brughor Axe-Biter"”a savage brute who is more interested in murdering and looting than scouting.
 
 ### Orc Camp
 
@@ -694,7 +694,7 @@ The Cragmaws are a mixed tribe of goblinoids, with a handful of bugbears lording
 
 > [!readaloud] 
 > 
-> Four plain straw pallets and [[compendium/items/bedroll\|bedrolls]] are lined up on the floor of this barracks. Brackets on the walls hold a number of weaponsâ€”[[compendium/items/spear\|spears]], swords, [[compendium/items/morningstar\|morningstars]], and more. The north wall shows signs of damage, but the floor is swept clean of rubble.{ #124}
+> Four plain straw pallets and [[compendium/items/bedroll\|bedrolls]] are lined up on the floor of this barracks. Brackets on the walls hold a number of weapons"”[[compendium/items/spear\|spears]], swords, [[compendium/items/morningstar\|morningstars]], and more. The north wall shows signs of damage, but the floor is swept clean of rubble.{ #124}
 
 
 
@@ -718,7 +718,7 @@ The lord of the castle once entertained his guests here, throwing lavish banquet
 
 
 
-This hall holds seven miserable [[compendium/bestiary/humanoid/goblin\|goblins]] and their leaderâ€”a fat, cantankerous [[compendium/bestiary/humanoid/goblin\|goblin]] with 12 hit points named Yegg. Yegg is the chief cook for the Cragmaws, and he viciously bullies his unwilling assistants as they go about the work of putting food on the tribe's table. If Yegg is killed, any goblins left alive flee to the east or west, avoiding the north door because of the trap in 2.
+This hall holds seven miserable [[compendium/bestiary/humanoid/goblin\|goblins]] and their leader"”a fat, cantankerous [[compendium/bestiary/humanoid/goblin\|goblin]] with 12 hit points named Yegg. Yegg is the chief cook for the Cragmaws, and he viciously bullies his unwilling assistants as they go about the work of putting food on the tribe's table. If Yegg is killed, any goblins left alive flee to the east or west, avoiding the north door because of the trap in 2.
 
 ### Awarding Experience Points
 
@@ -758,7 +758,7 @@ Goblins have no use for human gods, so the Cragmaws have rededicated this place 
 
 > [!readaloud] 
 > 
-> This chamber occupies the northern tower of the castle. A stone altar stands in the middle of the room, covered with bloodstained black cloth. Golden ritual implementsâ€”a chalice, a knife, and a censerâ€”are carefully arranged on top of the altar. Two archways to the south are covered with heavy curtains.{ #130}
+> This chamber occupies the northern tower of the castle. A stone altar stands in the middle of the room, covered with bloodstained black cloth. Golden ritual implements"”a chalice, a knife, and a censer"”are carefully arranged on top of the altar. Two archways to the south are covered with heavy curtains.{ #130}
 
 
 
@@ -820,7 +820,7 @@ Divide 200 XP equally among the characters if the party defeats the hobgoblins.
 
 ## 13. Owlbear Tower
 
-The door to this room is held shut with a heavy wooden barâ€”a subtle warning that danger lies beyond. When the bar is lifted, the creature in the room awakens and lets out a terrible roar.
+The door to this room is held shut with a heavy wooden bar"”a subtle warning that danger lies beyond. When the bar is lifted, the creature in the room awakens and lets out a terrible roar.
 
 The arrow slits here are shuttered, leaving the room dark. The boxed text assumes that the characters have [[compendium/rules/senses#Darkvision\|darkvision]] or a light source.
 
@@ -848,7 +848,7 @@ Divide 700 XP equally among the characters if the party defeats the owlbear or r
 
 ## 14. King's Quarters
 
-Any character who listens at the door hears two voices in a heated discussionâ€”a loud, growling voice demanding payment for something, and a silky smooth reply.
+Any character who listens at the door hears two voices in a heated discussion"”a loud, growling voice demanding payment for something, and a silky smooth reply.
 
 > [!readaloud] 
 > 

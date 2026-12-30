@@ -13,7 +13,7 @@
 
 You understand wealth, power, and privilege. You carry a noble title, and your family owns land, collects taxes, and wields significant political influence. You might be a pampered aristocrat unfamiliar with work or discomfort, a former merchant just elevated to the nobility, or a disinherited scoundrel with a disproportionate sense of entitlement. Or you could be an honest, hard-working landowner who cares deeply about the people who live and work on your land, keenly aware of your responsibility to them.
 
-Work with your DM to come up with an appropriate title and determine how much authority that title carries. A noble title doesn't stand on its ownâ€”it's connected to an entire family, and whatever title you hold, you will pass it down to your own children. Not only do you need to determine your noble title, but you should also work with the DM to describe your family and their influence on you.
+Work with your DM to come up with an appropriate title and determine how much authority that title carries. A noble title doesn't stand on its own"”it's connected to an entire family, and whatever title you hold, you will pass it down to your own children. Not only do you need to determine your noble title, but you should also work with the DM to describe your family and their influence on you.
 
 Is your family old and established, or was your title only recently bestowed? How much influence do they wield, and over what area? What kind of reputation does your family have among the other aristocrats of the region? How do the common people regard them?
 
@@ -29,7 +29,7 @@ You have the service of three retainers loyal to your family. These retainers ca
 
 ## Suggested Characteristics
 
-Nobles are born and raised to a very different lifestyle than most people ever experience, and their personalities reflect that upbringing. A noble title comes with a plethora of bondsâ€”responsibilities to family, to other nobles (including the sovereign), to the people entrusted to the family's care, or even to the title itself. But this responsibility is often a good way to undermine a noble.
+Nobles are born and raised to a very different lifestyle than most people ever experience, and their personalities reflect that upbringing. A noble title comes with a plethora of bonds"”responsibilities to family, to other nobles (including the sovereign), to the people entrusted to the family's care, or even to the title itself. But this responsibility is often a good way to undermine a noble.
 
 `dice: [](noble-retainers-variant.md#^personality-trait)`
 
@@ -81,5 +81,6 @@ Nobles are born and raised to a very different lifestyle than most people ever e
 | 3 | I too often hear veiled insults and threats in every word addressed to me, and I'm quick to anger. |
 | 4 | I have an insatiable desire for carnal pleasures. |
 | 5 | In fact, the world does revolve around me. |
-| 6 | By my words and actions, I often bring shame to my family. |
-^flaw
+| 6 | By my words and actions, I often bring shame to my family. |{ #flaw}
+
+

@@ -15,8 +15,7 @@ Read the boxed text when you're ready to start. If you create a different advent
 > 
 > You've spent the last few days following the High Road south from Neverwinter, and you've just recently veered east along the Triboar Trail.
 > 
-> You've encountered no trouble so far, but this territory can be dangerous. Bandits and outlaws have been known to lurk along the trail.{ #00d}
-
+> You've encountered no trouble so far, but this territory can be dangerous. Bandits and outlaws have been known to lurk along the trail.{ #00d}
 
 
 Before continuing with the adventure, take a few minutes to do the following:
@@ -39,16 +38,14 @@ Read the following boxed text to start the encounter:
 
 > [!readaloud] 
 > 
-> You've been on the Triboar Trail for about half a day. As you come around a bend, you spot two dead horses sprawled about fifty feet ahead of you, blocking the path. Each has several black-feathered [[compendium/items/arrow\|arrows]] sticking out of it. The woods press close to the trail here, with a steep embankment and dense thickets on either side.{ #00f}
-
+> You've been on the Triboar Trail for about half a day. As you come around a bend, you spot two dead horses sprawled about fifty feet ahead of you, blocking the path. Each has several black-feathered [[compendium/items/arrow\|arrows]] sticking out of it. The woods press close to the trail here, with a steep embankment and dense thickets on either side.{ #00f}
 
 
 If you are using the "Meet Me in Phandalin" adventure hook, then any character who approaches to make a closer investigation can identify the horses as belonging to [[compendium/bestiary/npc/gundren-rockseeker-lmop\|Gundren Rockseeker]] and [[compendium/bestiary/npc/sildar-hallwinter-lmop\|Sildar Hallwinter]]. They've been dead about a day, and it's clear that [[compendium/items/arrow\|arrows]] killed the horses. When the characters inspect the scene closer, read the following:
 
 > [!readaloud] 
 > 
-> The [[compendium/items/saddlebags\|saddlebags]] have been looted. Nearby lies an empty leather [[compendium/items/map-or-scroll-case\|map case]].{ #010}
-
+> The [[compendium/items/saddlebags\|saddlebags]] have been looted. Nearby lies an empty leather [[compendium/items/map-or-scroll-case\|map case]].{ #010}
 
 
 Four [[compendium/bestiary/humanoid/goblin\|goblins]] are hiding in the woods, two on each side of the road. They wait until someone approaches the bodies and then attack.
@@ -103,7 +100,7 @@ The leader of the Cragmaw bandits lairing here is a bugbear named Klarg, who has
 > 
 > Maps that appear in this adventure are for the DM's eyes only.
 > 
-> A map not only shows an adventure location in its entirety but also shows secret doors, hidden traps, and other elements the players aren't meant to seeâ€”hence the need for secrecy.
+> A map not only shows an adventure location in its entirety but also shows secret doors, hidden traps, and other elements the players aren't meant to see"”hence the need for secrecy.
 > 
 > Maps are best used to show multi-room lairs and other locations that have many places to explore. Therefore, not every location needs a map.
 > 
@@ -111,8 +108,7 @@ The leader of the Cragmaw bandits lairing here is a bugbear named Klarg, who has
 > 
 > **Scale and Grid.** A scale allows you to measure distances and dimensions accurately, which is important for combat encounters, magical effects, and light sources, among other things. Indoor maps use grid squares that are either 5 feet on a side or 10 feet on a side.
 > 
-> **Compass Rose.** A compass rose comes in handy when you're describing locations. For instance, you might need to tell players about "barrels along the north wall" or "the staircase descending to the west."{ #adventure-maps}
-
+> **Compass Rose.** A compass rose comes in handy when you're describing locations. For instance, you might need to tell players about "barrels along the north wall" or "the staircase descending to the west."{ #adventure-maps}
 
 
 ### General Features
@@ -150,8 +146,7 @@ The stream that flows through the complex is only 2 feet deep, cold, and slow mo
 > - About fifteen goblins currently dwell in the lair.  
 > - Their leader is a bugbear named Klarg. He answers to King Grol, chief of the Cragmaw tribe, who dwells in Cragmaw Castle. (The goblins can provide basic directions to Cragmaw Castle. It's about twenty miles northeast of the Cragmaw hideout, in Neverwinter Wood.)  
 > - Klarg received a messenger goblin from King Grol a few days ago. The messenger told him that someone named the Black Spider was paying the Cragmaws to watch out for the dwarf [[compendium/bestiary/npc/gundren-rockseeker-lmop\|Gundren Rockseeker]], capture him, and send him and anything he was carrying back to King Grol. Klarg followed his orders. Gundren was ambushed and taken along with his personal effects, including a map.  
-> - The dwarf and his map were delivered to King Grol, as instructed. The dwarf's human companion is being held in the "eating cave" (6).  { #what-the-goblins-know}
-
+> - The dwarf and his map were delivered to King Grol, as instructed. The dwarf's human companion is being held in the "eating cave" (6).  { #what-the-goblins-know}
 
 
 ### 1. Cave Mouth
@@ -160,15 +155,14 @@ The trail from the goblin ambush site leads to the entrance of the Cragmaw hideo
 
 > [!readaloud] 
 > 
-> Following the goblins' trail, you come across a large cave in a hillside five miles from the scene of the ambush. A shallow stream flows out of the cave mouth, which is screened by dense briar thickets. A narrow dry path leads into the cave on the right-hand side of the stream.{ #01c}
-
+> Following the goblins' trail, you come across a large cave in a hillside five miles from the scene of the ambush. A shallow stream flows out of the cave mouth, which is screened by dense briar thickets. A narrow dry path leads into the cave on the right-hand side of the stream.{ #01c}
 
 
 The thicket in 2 is impenetrable from the west side of the stream.
 
 #### Developments
 
-The goblins in 2 are supposed to be keeping watch on this area, but they are not paying attention. (Goblins can be lazy that way.) However, if the characters make a lot of noise hereâ€”for example, loudly arguing about what to do next, setting up a camp, cutting down brush, and so onâ€”the goblins in 2 notice and attack them through the thicket, which provides the goblins with three-quarters cover (see the rulebook for rules on cover).
+The goblins in 2 are supposed to be keeping watch on this area, but they are not paying attention. (Goblins can be lazy that way.) However, if the characters make a lot of noise here"”for example, loudly arguing about what to do next, setting up a camp, cutting down brush, and so on"”the goblins in 2 notice and attack them through the thicket, which provides the goblins with three-quarters cover (see the rulebook for rules on cover).
 
 ### 2. Goblin Blind
 
@@ -176,8 +170,7 @@ When the characters cross to the east side of the stream, they can see around th
 
 > [!readaloud] 
 > 
-> On the east side of the stream flowing from the cave mouth, a small area in the briar thickets has been hollowed out to form a lookout post or blind. Wooden planks flatten out the briars and provide room for guards to lie hidden and watch the areaâ€”including a pair of goblins lurking there right now!{ #01f}
-
+> On the east side of the stream flowing from the cave mouth, a small area in the briar thickets has been hollowed out to form a lookout post or blind. Wooden planks flatten out the briars and provide room for guards to lie hidden and watch the area"”including a pair of goblins lurking there right now!{ #01f}
 
 
 Two [[compendium/bestiary/humanoid/goblin\|goblins]] are stationed here. If the goblins notice intruders in 1, they open fire with their bows, shooting through the thickets and probably catching the characters by surprise. If the goblins don't notice the adventurers in 1, they spot them when they splash across the stream, and neither side is [[compendium/rules/conditions#Surprised\|surprised]].
@@ -186,7 +179,7 @@ Characters moving carefully or scouting ahead might be able to surprise the gobl
 
 #### Thickets
 
-The thickets around the clearing are difficult terrain, but they aren't dangerousâ€”just annoying. They provide half cover to creatures attacking through them. (See "difficult terrain" and "Cover" in the rulebook for more information.)
+The thickets around the clearing are difficult terrain, but they aren't dangerous"”just annoying. They provide half cover to creatures attacking through them. (See "difficult terrain" and "Cover" in the rulebook for more information.)
 
 ### 3. Kennel
 
@@ -194,8 +187,7 @@ The Cragmaws keep a kennel of foul-tempered wolves that they are training for ba
 
 > [!readaloud] 
 > 
-> Just inside the cave mouth, a few uneven stone steps lead up to a small, dank chamber on the east side of the passage. The cave narrows to a steep fissure at the far end, and is filled with the stench of animals. Savage snarls and the sounds of rattling chains greet your ears where three wolves are chained up just inside the opening. Each wolf's chain leads to an iron rod driven into the base of a stalagmite.{ #022}
-
+> Just inside the cave mouth, a few uneven stone steps lead up to a small, dank chamber on the east side of the passage. The cave narrows to a steep fissure at the far end, and is filled with the stench of animals. Savage snarls and the sounds of rattling chains greet your ears where three wolves are chained up just inside the opening. Each wolf's chain leads to an iron rod driven into the base of a stalagmite.{ #022}
 
 
 Three [[compendium/bestiary/beast/wolf\|wolves]] are confined here. They can't reach targets standing on the steps, but all three attack any creature except a goblin that moves into the room (see the "Developments" section). Goblins in nearby caves ignore the sounds of fighting wolves, since they constantly snap and snarl at each other.
@@ -218,16 +210,14 @@ From this point on, characters without [[compendium/rules/senses#Darkvision\|dar
 
 > [!readaloud] 
 > 
-> The main passage from the cave mouth climbs steeply upward, the stream plunging and splashing down its west side. In the shadows, a side passage leads west across the other side of the stream.{ #026}
-
+> The main passage from the cave mouth climbs steeply upward, the stream plunging and splashing down its west side. In the shadows, a side passage leads west across the other side of the stream.{ #026}
 
 
 Characters using light or [[compendium/rules/senses#Darkvision\|darkvision]] to look farther up the passage spot the bridge at 5. Add:
 
 > [!readaloud] 
 > 
-> In the shadows of the ceiling to the north, you can just make out the dim shape of a rickety bridge of wood and rope crossing over the passage ahead of you. Another passage intersects this one, twenty feet above the floor.{ #027}
-
+> In the shadows of the ceiling to the north, you can just make out the dim shape of a rickety bridge of wood and rope crossing over the passage ahead of you. Another passage intersects this one, twenty feet above the floor.{ #027}
 
 
 Any character who can see the bridge in 5 might also notice the goblin guarding the bridge. Doing so requires a Wisdom ([[compendium/rules/skills#Perception\|Perception]]) check contested by the goblin's Dexterity ([[compendium/rules/skills#Stealth\|Stealth]]) check result.
@@ -236,7 +226,17 @@ The goblin notices the characters if they carry any light or don't use stealth a
 
 #### Western Passage
 
-This passage is choked with rubble and has steep escarpments. Treat the area as difficult terrain (see "difficult terrain" in the rulebook).
+This passage is choked with rubble and has steep escarpments. Treat the area as difficult terrain.
+
+There is an unstable ledge along the passage with a [[compendium/bestiary/beast/giant-poisonous-snake\|giant-poisonous-snake]] coiled on in. Passive perception of 13 or higher prevents being surprised. The snake fights whoever disturbs it (*including [[compendium/bestiary/humanoid/goblin\|goblins]]*), it has advantage on attacks while on the ledge.
+
+The goblin on the overpass is alerted when the snake fight breaks out.
+
+Any movement or attack is done on the ledge needs a DC 10 Acrobatics check, else the ledge tumbles.
+The ledge falls and any creature in the eastern half of the passage makes a DC 10 Dexterity saving throw.
+On a fail take (2d6) bludgeoning damage from the debris and fall prone. Take half on a success, no prone.
+
+
 
 The ledge between the two escarpments is fragile. Any weight in excess of 100 pounds loosens the whole mass and sends it tumbling down to the east. Any creature on the ledge when it falls must make a DC 10 Dexterity saving throw, taking `dice:2d6|noform|noparens|avg` (`2d6`) bludgeoning damage on a failure, or half as much damage on a success. The creature also falls [[compendium/rules/conditions#Prone\|prone]] on a failed save (see "Being Prone" in the rulebook).
 
@@ -246,16 +246,14 @@ Where a high tunnel passes through the larger tunnel cavern below, the goblins h
 
 > [!readaloud] 
 > 
-> The stream passage continues up beyond another set of uneven steps ahead, bending eastward as it goes. A waterfall sounds out from a larger cavern somewhere ahead of you.{ #02a}
-
+> The stream passage continues up beyond another set of uneven steps ahead, bending eastward as it goes. A waterfall sounds out from a larger cavern somewhere ahead of you.{ #02a}
 
 
 If the characters didn't spot the bridge while navigating 4, they spot it now. Add:
 
 > [!readaloud] 
 > 
-> A rickety bridge spans the passage, connecting two tunnels that are 20 feet above the stream.{ #02b}
-
+> A rickety bridge spans the passage, connecting two tunnels that are 20 feet above the stream.{ #02b}
 
 
 One [[compendium/bestiary/humanoid/goblin\|goblin]] stands watch on the bridge. It is hiding, and characters can spot it by succeeding on a Wisdom ([[compendium/rules/skills#Perception\|Perception]]) check contested by the goblin's Dexterity ([[compendium/rules/skills#Stealth\|Stealth]]) check. This guard is lazy and inattentive. If no characters are using light sources, each character can attempt a Dexterity ([[compendium/rules/skills#Stealth\|Stealth]]) check against the goblin's passive Wisdom ([[compendium/rules/skills#Perception\|Perception]]) score to creep by without being noticed.
@@ -274,8 +272,7 @@ The large pools in 7 have collapsible walls that can be yanked out of place to r
 
 > [!readaloud] 
 > 
-> The passage is suddenly filled with a mighty roar, as a huge surge of rushing water pours down from above!{ #02e}
-
+> The passage is suddenly filled with a mighty roar, as a huge surge of rushing water pours down from above!{ #02e}
 
 
 The flood threatens all creatures in the tunnel. (Creatures on the bridge at 5 are out of danger, as are any characters successfully climbing the cavern walls.) Any creature within 10 feet of the disused passage at 4 or the steps leading up to 3 can attempt a DC 10 Dexterity saving throw to avoid being swept away. A creature that fails to get out of the way can attempt a DC 15 Strength saving throw to hold on. On a failed save, the character is knocked [[compendium/rules/conditions#Prone\|prone]] and washed down to 1, taking `dice:1d6|noform|noparens|avg` (`1d6`) bludgeoning damage along the way.
@@ -288,8 +285,7 @@ The Cragmaw raiders stationed in the hideout use this area as a common room and 
 
 > [!readaloud] 
 > 
-> This large cave is divided in half by a ten-foot-high escarpment. A steep natural staircase leads from the lower portion to the upper ledge. The air is hazy with the smoke of a cooking fire, and pungent from the smell of poorly cured hides and unwashed goblins.{ #030}
-
+> This large cave is divided in half by a ten-foot-high escarpment. A steep natural staircase leads from the lower portion to the upper ledge. The air is hazy with the smoke of a cooking fire, and pungent from the smell of poorly cured hides and unwashed goblins.{ #030}
 
 
 Six [[compendium/bestiary/humanoid/goblin\|goblins]] inhabit this den, and one of them is a leader with 12 hit points. The five ordinary goblins tend the cooking fire in the lower (northern) part of the cave near the entrance passage, while the leader rests in the upper (southern) part of the cave.
@@ -344,8 +340,7 @@ If the goblins have drained either pool to flood the passage, adjust the followi
 
 > [!readaloud] 
 > 
-> This cavern is half filled with two large pools of water. A narrow waterfall high in the eastern wall feeds the pool, which drains out the western end of the chamber to form the stream that flows out of the cave mouth below. Low fieldstone walls serve as dams holding the water in. A wide exit stands to the south, while two smaller passages lead west. The sound of the waterfall echoes through the cavern, making it difficult to hear.{ #035}
-
+> This cavern is half filled with two large pools of water. A narrow waterfall high in the eastern wall feeds the pool, which drains out the western end of the chamber to form the stream that flows out of the cave mouth below. Low fieldstone walls serve as dams holding the water in. A wide exit stands to the south, while two smaller passages lead west. The sound of the waterfall echoes through the cavern, making it difficult to hear.{ #035}
 
 
 Three [[compendium/bestiary/humanoid/goblin\|goblins]] guard this cave. If the goblin in 5 spotted the characters and warned the goblins here, they are ready for trouble. The noise of the waterfall means that the creatures in 8 can't hear any fighting that takes place here, and vice versa. Therefore, as soon as a fight breaks out here, one goblin flees to 8 to warn Klarg.
@@ -360,8 +355,7 @@ The leader of the goblinoids insists on keeping the bulk of the raiders' stolen 
 
 > [!readaloud] 
 > 
-> Sacks and crates of looted provisions are piled up in the south end of this large cave. To the west, the floor slopes toward a narrow opening that descends into darkness. A larger opening leads north down a set of natural stone steps, the roar of falling water echoing from beyond. In the middle of the cavern, the coals of a large fire smolder.{ #038}
-
+> Sacks and crates of looted provisions are piled up in the south end of this large cave. To the west, the floor slopes toward a narrow opening that descends into darkness. A larger opening leads north down a set of natural stone steps, the roar of falling water echoing from beyond. In the middle of the cavern, the coals of a large fire smolder.{ #038}
 
 
 Klarg the [[compendium/bestiary/humanoid/bugbear\|bugbear]] shares this cave with his mangy pet [[compendium/bestiary/beast/wolf\|wolf]], Ripper, and two [[compendium/bestiary/humanoid/goblin\|goblins]]. The bugbear is filled with delusions of grandeur and views himself as a mighty warlord just beginning his career of conquest. He is not entirely sane, referring to himself in the third person ("Who dares defy Klarg?" or "Klarg will build a throne from your bones, puny ones!"). The goblins under his command resent his bullying.
@@ -376,7 +370,7 @@ A niche in the western wall forms the top of a shaft that descends 30 feet to 3.
 
 #### Supplies
 
-The piles of sacks and crates can provide half cover to any creature fighting or hiding behind them. Most are marked with the image of a blue lionâ€”the symbol of the Lionshield Coster, a merchant company with a warehouse and trading post in Phandalin. Hidden among the supplies is an unlocked treasure chest belonging to Klarg (see the "Treasure" section). Any character who searches the supplies finds the chest.
+The piles of sacks and crates can provide half cover to any creature fighting or hiding behind them. Most are marked with the image of a blue lion"”the symbol of the Lionshield Coster, a merchant company with a warehouse and trading post in Phandalin. Hidden among the supplies is an unlocked treasure chest belonging to Klarg (see the "Treasure" section). Any character who searches the supplies finds the chest.
 
 #### Developments
 

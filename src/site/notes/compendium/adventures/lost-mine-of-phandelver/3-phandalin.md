@@ -13,10 +13,9 @@ When the characters first arrive in Phandalin, read:
 
 > [!readaloud] 
 > 
-> The rutted track emerges from a wooded hillside, and you catch your first glimpse of Phandalin. The town consists of forty or fifty simple log buildings, some built on old fieldstone foundations. More old ruinsâ€”crumbling stone walls covered in ivy and briarsâ€”surround the newer houses and shops, showing how this must have been a much larger town in centuries past. Most of the newer buildings are set on the sides of the cart track, which widens into a muddy main street of sorts as it climbs toward a ruined manor house on a hillside at the east side of town.
+> The rutted track emerges from a wooded hillside, and you catch your first glimpse of Phandalin. The town consists of forty or fifty simple log buildings, some built on old fieldstone foundations. More old ruins"”crumbling stone walls covered in ivy and briars"”surround the newer houses and shops, showing how this must have been a much larger town in centuries past. Most of the newer buildings are set on the sides of the cart track, which widens into a muddy main street of sorts as it climbs toward a ruined manor house on a hillside at the east side of town.
 > 
-> As you approach, you see children playing on the town green and townsfolk tending to chores or running errands at shops. Many people look up as you approach, but all return to their business as you go by.{ #041}
-
+> As you approach, you see children playing on the town green and townsfolk tending to chores or running errands at shops. Many people look up as you approach, but all return to their business as you go by.{ #041}
 
 
 If [[compendium/bestiary/npc/sildar-hallwinter-lmop\|Sildar Hallwinter]] is with the party, add:
@@ -25,8 +24,7 @@ If [[compendium/bestiary/npc/sildar-hallwinter-lmop\|Sildar Hallwinter]] is with
 > 
 > Sildar seems much more at ease.
 > 
-> "My friends," he says, "let us secure lodgings. I'm told the local inn is very quaint."{ #042}
-
+> "My friends," he says, "let us secure lodgings. I'm told the local inn is very quaint."{ #042}
 
 
 Sildar's plan is to get some rest at the Stonehill Inn, then search Phandalin for signs of the missing wizard, Iarno Albrek. When his investigation hits a dead end, he sets up a meeting with Townmaster Harbin Wester (see the "Townmaster's Hall" section).
@@ -79,7 +77,7 @@ If you're not sure how to run an NPC, a good way to start is to have the charact
 
 - **Relax.** Don't worry about impressing your players with your thespian skills (or lack thereof).  
 - **Get inside the NPCs' minds.** Imagine how they might react to the characters, and strive to be realistic.  
-- **Mug it up.** Scowl, smile, snarl, flutter your eyelashes, pout, cross your eyes, rub your hands togetherâ€”whatever it takes to make your NPCs come to life.  
+- **Mug it up.** Scowl, smile, snarl, flutter your eyelashes, pout, cross your eyes, rub your hands together"”whatever it takes to make your NPCs come to life.  
 - **Try different voices.** Borrow distinctive speech patterns from real life, movies, and television. Adjust the volume as appropriate. An NPC can be loud, soft-spoken, or something in between.  
 - **Keep the game moving.** Let the players steer the interactions with the NPCs.  
 
@@ -99,8 +97,7 @@ The following sections detail specific locations in town.
 
 > [!readaloud] 
 > 
-> In the center of town stands a large, newly built roadhouse of fieldstone and rough-hewn timbers. The common room is filled with locals nursing mugs of ale or cider, all of them eyeing you with curiosity.{ #04b}
-
+> In the center of town stands a large, newly built roadhouse of fieldstone and rough-hewn timbers. The common room is filled with locals nursing mugs of ale or cider, all of them eyeing you with curiosity.{ #04b}
 
 
 This modest inn has six rooms for rent ([[compendium/bestiary/npc/sildar-hallwinter-lmop\|Sildar Hallwinter]] takes one). If the characters decide to stay here, see "Food, Drink, and Lodging" in the rulebook for pricing. (The characters' other alternative for lodging is to camp outside the town, or to persuade a farmer such as Daran Edermath or Qelline Alderleaf to let them sleep in a hayloft.)
@@ -113,53 +110,47 @@ Spending a little time in the common room and chatting up the townspeople can pr
 
 > [!note] Narth, an old farmer
 > 
-> "Sister Garaele, who oversees the Shrine of Luck, recently left town for a few days, then returned wounded and exhausted."{ #narth-an-old-farmer}
-
+> "Sister Garaele, who oversees the Shrine of Luck, recently left town for a few days, then returned wounded and exhausted."{ #narth-an-old-farmer}
 
 
 (See the "Shrine of Luck" section for more information.)
 
 > [!note] Elsa, a gossipy barmaid
 > 
-> "Daran Edermath, the orchard keeper, is a former adventurer."{ #elsa-a-gossipy-barmaid}
-
+> "Daran Edermath, the orchard keeper, is a former adventurer."{ #elsa-a-gossipy-barmaid}
 
 
 (See the "Edermath Orchard" section for more information.)
 
 > [!note] Lanar, a miner
 > 
-> "Orc raiders have been seen on the east end of Triboar Trail. The townmaster is looking for someone to run them off."{ #lanar-a-miner}
-
+> "Orc raiders have been seen on the east end of Triboar Trail. The townmaster is looking for someone to run them off."{ #lanar-a-miner}
 
 
 (See the "Townmaster's Hall" section for more information.)
 
 > [!note] Trilena, the innkeeper's wife
 > 
-> "Thel Dendrar, a local woodcarver, stood up to the Redbrands a tenday ago when they came by his shop and leered at his wife. The ruffians murdered him. Several townsfolk saw it happen. The Redbrands grabbed his body, and now his wife, daughter, and son have gone missing too."{ #trilena-the-innkeepers-wife}
-
+> "Thel Dendrar, a local woodcarver, stood up to the Redbrands a tenday ago when they came by his shop and leered at his wife. The ruffians murdered him. Several townsfolk saw it happen. The Redbrands grabbed his body, and now his wife, daughter, and son have gone missing too."{ #trilena-the-innkeepers-wife}
 
 
 (Unknown to Trilena and the other townsfolk, the Redbrands took Thel's wife and children to their secret hideout.)
 
 > [!note] Pip, Toblen's young son
 > 
-> "Qelline Alderleaf's son Carp said he found a secret tunnel in the woods, but Redbrands almost caught him."{ #pip-toblens-young-son}
-
+> "Qelline Alderleaf's son Carp said he found a secret tunnel in the woods, but Redbrands almost caught him."{ #pip-toblens-young-son}
 
 
 (See the "Alderleaf Farm" section for more information.)
 
 > [!note] Freda, a weaver
 > 
-> "The Redbrands hassle every business in town, except for the Phandalin Miner's Exchange. They don't want trouble with Halia Thornton, who runs it."{ #freda-a-weaver}
-
+> "The Redbrands hassle every business in town, except for the Phandalin Miner's Exchange. They don't want trouble with Halia Thornton, who runs it."{ #freda-a-weaver}
 
 
 (See the "Phandalin Miner's Exchange" section for more information.)
 
-These leads should point the characters toward opportunities for adventure in and around Phandalin. In addition, any NPC at the inn can tell the characters that the Redbrands frequent the Sleeping Giant tap house at the east end of townâ€”and that the ruffians are trouble.
+These leads should point the characters toward opportunities for adventure in and around Phandalin. In addition, any NPC at the inn can tell the characters that the Redbrands frequent the Sleeping Giant tap house at the east end of town"”and that the ruffians are trouble.
 
 ## Barthen's Provisions
 
@@ -197,8 +188,7 @@ If the party deals with the Redbrands and investigates Old Owl Well, Daran Ederm
 
 > [!readaloud] 
 > 
-> Hanging above the front door of this modest trading post is a sign shaped like a wooden shield with a blue lion painted on it.{ #05a}
-
+> Hanging above the front door of this modest trading post is a sign shaped like a wooden shield with a blue lion painted on it.{ #05a}
 
 
 This building is owned by the Lionshields, a merchant company based in the city of Yartar, over a hundred miles to the east. They ship finished goods to Phandalin and other small settlements throughout the region, but this outpost has been hard hit by banditry. The most recent Lionshield caravan due in Phandalin never arrived. (It was attacked and its cargo captured by the Cragmaw goblins.)
@@ -263,11 +253,10 @@ This rundown tap house is a dirty, dangerous watering hole at the end of Phandal
 
 > [!readaloud] 
 > 
-> The townmaster's hall has sturdy stone walls, a pitched wooden roof, and a bell tower at the back. Posted on a board next to the front door is a notice written in Common. It reads: "REWARDâ€”Orcs near Wyvern Tor! Those of a mind to face the orc menace should inquire within." The notice bears the town's seal and an indecipherable signature.{ #067}
+> The townmaster's hall has sturdy stone walls, a pitched wooden roof, and a bell tower at the back. Posted on a board next to the front door is a notice written in Common. It reads: "REWARD"”Orcs near Wyvern Tor! Those of a mind to face the orc menace should inquire within." The notice bears the town's seal and an indecipherable signature.{ #067}
 
 
-
-Phandalin has no functioning government, but the townsfolk elect someone to serve as townmaster each year. The townmaster serves as a judge in minor disputes and keeps any records that need to be kept. The current townmaster is a male human banker named Harbin Westerâ€”a fat, pompous old fool. Completely intimidated by the Redbrands, he claims that they're "just a mercenary guild, and not all that much trouble, really."
+Phandalin has no functioning government, but the townsfolk elect someone to serve as townmaster each year. The townmaster serves as a judge in minor disputes and keeps any records that need to be kept. The current townmaster is a male human banker named Harbin Wester"”a fat, pompous old fool. Completely intimidated by the Redbrands, he claims that they're "just a mercenary guild, and not all that much trouble, really."
 
 The townmaster's hall has a small but serviceable jail in the cellar. The jail consists of two cells, and Harbin carries keys to the cell doors.
 
@@ -283,7 +272,7 @@ Sildar also encourages the characters to keep up the pressure on the Cragmaw gob
 
 ### Quest: Finding Iarno
 
-After questioning several locals, Sildar learns that Iarno Albrek, a fellow member of the Lords' Alliance, disappeared while exploring the area around Tresendar Manor about two months ago, shortly after arriving in Phandalin. Sildar asks the characters to investigate the manor and the surrounding area to find and bring back Iarnoâ€”or what's left of him, if something killed him. Sildar describes Iarno as "a short, dark-bearded human wizard in his thirties."
+After questioning several locals, Sildar learns that Iarno Albrek, a fellow member of the Lords' Alliance, disappeared while exploring the area around Tresendar Manor about two months ago, shortly after arriving in Phandalin. Sildar asks the characters to investigate the manor and the surrounding area to find and bring back Iarno"”or what's left of him, if something killed him. Sildar describes Iarno as "a short, dark-bearded human wizard in his thirties."
 
 Unknown to Sildar, Iarno created the Redbrands, installed himself as their leader, and took the alias Glasstaff to conceal his identity. (The Redbrands call him that because he carries a glass staff.) Once he learns the truth about Iarno, Sildar expresses a desire to have the wizard captured and transported to Neverwinter to face the judgment of a higher authority. Regardless of Iarno's fate, Sildar rewards the party with 200 gp for eliminating the Redbrand threat.
 
@@ -309,28 +298,24 @@ If the characters confront the Redbrands at the Sleeping Giant, read:
 
 > [!note] 
 > 
-> The Sleeping Giant is a ramshackle taproom at the east end of town. Four human ruffians linger on the covered porch, perched on empty ale barrels or leaning against the wall. They all wear grimy scarlet cloaks, their sullen stares fixed on you as you approach.{ #06f}
-
+> The Sleeping Giant is a ramshackle taproom at the east end of town. Four human ruffians linger on the covered porch, perched on empty ale barrels or leaning against the wall. They all wear grimy scarlet cloaks, their sullen stares fixed on you as you approach.{ #06f}
 
 
 > [!note] Redbrand Ruffian
 > 
-> One of the thugs spits on the ground. "Well, well," he snarls. "Here's a whole pack of little puppies. What do you want, puppies? Come here to bark at us?"{ #redbrand-ruffian}
-
+> One of the thugs spits on the ground. "Well, well," he snarls. "Here's a whole pack of little puppies. What do you want, puppies? Come here to bark at us?"{ #redbrand-ruffian}
 
 
 If the Redbrands confront the characters in the street, read:
 
 > [!note] 
 > 
-> As you head back into the street, you see four armed ruffians waiting for you. All of them are humans wearing grimy red cloaks, their hands on their weapons as they watch you. One of the ruffians spits on the ground.{ #071}
-
+> As you head back into the street, you see four armed ruffians waiting for you. All of them are humans wearing grimy red cloaks, their hands on their weapons as they watch you. One of the ruffians spits on the ground.{ #071}
 
 
 > [!note] Redbrand Ruffian
 > 
-> "Time for you to move on, strangers. Give us your stuff, and be on your way."{ #redbrand-ruffian}
-
+> "Time for you to move on, strangers. Give us your stuff, and be on your way."{ #redbrand-ruffian}
 
 
 Continue the insults and baiting as long as you like. The Redbrands attack in a round or two if the characters don't. Neither side is [[compendium/rules/conditions#Surprised\|surprised]], because it's obvious that a fight is brewing.
@@ -402,8 +387,7 @@ When the characters open the door, read the following:
 
 > [!readaloud] 
 > 
-> The door opens onto a five-foot-wide landing fifteen feet above a large cellar, with stone steps descending to the floor in two short flights. Another door stands beneath the stairs to the north. A large stone cistern occupies the western part of the room, whose walls are lined with kegs and barrels.{ #07c}
-
+> The door opens onto a five-foot-wide landing fifteen feet above a large cellar, with stone steps descending to the floor in two short flights. Another door stands beneath the stairs to the north. A large stone cistern occupies the western part of the room, whose walls are lined with kegs and barrels.{ #07c}
 
 
 This room appears to be a large storage cellar, exactly the sort of thing one might expect to find beneath an old manor. The Redbrands want to keep their base of operations hidden, so other than the barrels filled with fresh provisions, nothing in this room gives away their presence.
@@ -434,8 +418,7 @@ Most of the Redbrands' human members have lodgings in Phandalin. This barracks i
 
 > [!readaloud] 
 > 
-> This appears to be a storeroom pressed into service as living quarters. Two double bunks stand against the wall near the door, while barrels and crates fill the southern half of the chamber.{ #082}
-
+> This appears to be a storeroom pressed into service as living quarters. Two double bunks stand against the wall near the door, while barrels and crates fill the southern half of the chamber.{ #082}
 
 
 Three [[compendium/bestiary/humanoid/redbrand-ruffian-lmop\|Redbrand ruffians]] are resting in this room. If they hear a good deal of noise in 1 (including loud voices or barrels being rolled around), they prepare themselves for a fight and try to surprise intruders.
@@ -456,8 +439,7 @@ This area was part of Tresendar Manor's original cellars. The Redbrands dug out 
 
 > [!readaloud] 
 > 
-> Thick dust covers the flagstones of this somber hallway. The walls are decorated with faux columns every ten feet, and the double doors at the west end of the hall are sheathed in copper plate, now green with age. A relief carving of a mournful angel graces the doors.{ #086}
-
+> Thick dust covers the flagstones of this somber hallway. The walls are decorated with faux columns every ten feet, and the double doors at the west end of the hall are sheathed in copper plate, now green with age. A relief carving of a mournful angel graces the doors.{ #086}
 
 
 The pit trap in the middle of the hallway is hidden under a false floor consisting of loose stone tiles laid atop breakaway timbers. The tiles and timbers collapse under 100 or more pounds of weight. A character searching the hall for traps can spot the covered pit with a successful DC 15 Wisdom ([[compendium/rules/skills#Perception\|Perception]]) check. A successful check also reveals narrow ledges on the north and south sides of the pit. A creature attempting to skirt around the pit using one of these ledges must succeed on a DC 10 Dexterity ([[compendium/rules/skills#Acrobatics\|Acrobatics]]) check.
@@ -474,13 +456,12 @@ The elders of the long-gone Tresendar family were once laid to rest in this maus
 
 > [!readaloud] 
 > 
-> Three large stone sarcophagi stand within this dusty crypt, and propped up against each sarcophagus is a human skeleton clad in bits of rusty mail. False columns along the walls are carved in the image of spreading oak trees. The double doors in the southeast corner are sheathed in tarnished copper plate.{ #089}
-
+> Three large stone sarcophagi stand within this dusty crypt, and propped up against each sarcophagus is a human skeleton clad in bits of rusty mail. False columns along the walls are carved in the image of spreading oak trees. The double doors in the southeast corner are sheathed in tarnished copper plate.{ #089}
 
 
 The three [[compendium/bestiary/undead/skeleton\|skeletons]] are animated and attack any creature that comes within 10 feet of the door leading to 5 or the door leading to 6, unless that creature is wearing the scarlet cloak of the Redbrands or speaks the password "Illefarn" (the name of an ancient elven nation, which once spread across much of the Sword Coast).
 
-The stone lid of each sarcophagus is carved to depict the person entombed withinâ€”two human males and one human female, all of noble bearing. If opened, the tombs contain mostly moldering bones and scraps of clothing, but see the "Treasure" section.
+The stone lid of each sarcophagus is carved to depict the person entombed within"”two human males and one human female, all of noble bearing. If opened, the tombs contain mostly moldering bones and scraps of clothing, but see the "Treasure" section.
 
 ### Developments
 
@@ -502,13 +483,12 @@ For the past two months, the Redbrands have been capturing travelers in the area
 > 
 > This long room is partitioned into three areas, with iron bars walling off the north and south. Filthy straw lines the floors of those cells, the hinged doors of which are secured by chains and padlocks. A pair of disheveled human women are held in the cell to the south, while a human boy is confined to the north. All are dressed in plain gray tunics and have iron collars fitted around their necks.
 > 
-> A heap of discarded clothing is piled carelessly against the far wall.{ #08e}
-
+> A heap of discarded clothing is piled carelessly against the far wall.{ #08e}
 
 
 Two [[compendium/bestiary/humanoid/redbrand-ruffian-lmop\|Redbrand Ruffians]] in scarlet cloaks stand guard here, though they spend most of their time taunting the hapless prisoners (see the "Captives" section). If they hear fighting in 5, they take up position against the wall near the door, then try to surprise intruders. The captives are too intimidated to shout warnings or call for help.
 
-The heap of clothing belongs to the various captives who have been housed here over the last two monthsâ€”at least a dozen people to judge by the size of the pile.
+The heap of clothing belongs to the various captives who have been housed here over the last two months"”at least a dozen people to judge by the size of the pile.
 
 ### Cell Doors
 
@@ -534,8 +514,7 @@ The door to this room is locked from the outside. Across from the locked door is
 
 > [!readaloud] 
 > 
-> Racks of weapons line the walls of this chamber, including [[compendium/items/spear\|spears]], swords, crossbows, and [[compendium/items/crossbow-bolt\|bolts]]. A dozen dirty red cloaks hang from hooks by the door.{ #094}
-
+> Racks of weapons line the walls of this chamber, including [[compendium/items/spear\|spears]], swords, crossbows, and [[compendium/items/crossbow-bolt\|bolts]]. A dozen dirty red cloaks hang from hooks by the door.{ #094}
 
 
 The Redbrands have ambitious plans to expand their numbers in the near future, so they have been stockpiling arms and armor.
@@ -550,8 +529,7 @@ In this chamber, the Redbrands take stock of their stolen wares, either shipping
 > 
 > This area is the north end of a large natural cavern, but it has been finished with dressed stone block walls and a flagstone floor. Several barrels are stored against the walls here, along with a number of empty crates, straw for packing, [[compendium/items/hammer\|hammers]], [[compendium/items/crowbar\|pry bars]], and nails.
 > 
-> The cavern continues for some distance to the south. You can make out several passages that open up off the larger cavern, and what looks like a deep pit or crevasse in the floor.{ #096}
-
+> The cavern continues for some distance to the south. You can make out several passages that open up off the larger cavern, and what looks like a deep pit or crevasse in the floor.{ #096}
 
 
 This room contains two secret doors, one leading to 6 and the other to 12. See the "General Features" section (link below) for more information on secret doors.
@@ -566,8 +544,7 @@ The characters arrive here by one of three routes: the tunnel from 1, the storer
 
 > [!readaloud] 
 > 
-> A cold breeze fills this large natural cavern, carrying with it the faint scent of decaying flesh. A crevasse divides the cavern and is flanked by two rough stone columns that support the twenty-foot-high ceiling. Two arched wooden bridges span the chasm.{ #099}
-
+> A cold breeze fills this large natural cavern, carrying with it the faint scent of decaying flesh. A crevasse divides the cavern and is flanked by two rough stone columns that support the twenty-foot-high ceiling. Two arched wooden bridges span the chasm.{ #099}
 
 
 The guardian of this cave is a [[compendium/bestiary/aberration/nothic\|nothic]], an insane subterranean monster that hungers for flesh. The creature, lured by a faint magical effect emanating from the crevasse, was occupying the area when the Redbrands moved in. Iarno managed to strike a bargain with the monster, convincing it to help guard the stronghold in exchange for treasure and the occasional gift of fresh meat. Still, the nothic is untrustworthy.
@@ -606,8 +583,7 @@ A character who listens at this door with a successful DC 10 Wisdom ([[compendiu
 
 > [!readaloud] 
 > 
-> This barracks contains four roughly built wooden bunks, with heaped-up blankets and dirty dishes scattered about. A strong smell of unwashed bodies and rotten meat fills the air. Three tall, furry humanoids are lounging among the mess, barking orders at a sad little goblin that demeans itself for their amusement. Your sudden appearance causes the goblin to faint.{ #09f}
-
+> This barracks contains four roughly built wooden bunks, with heaped-up blankets and dirty dishes scattered about. A strong smell of unwashed bodies and rotten meat fills the air. Three tall, furry humanoids are lounging among the mess, barking orders at a sad little goblin that demeans itself for their amusement. Your sudden appearance causes the goblin to faint.{ #09f}
 
 
 Three [[compendium/bestiary/humanoid/bugbear\|bugbears]] and one [[compendium/bestiary/humanoid/goblin\|goblin]] are present. The goblin, Droop, falls [[compendium/rules/conditions#Unconscious\|unconscious]] at the sight of the party, but another creature can use an action to wake him. Otherwise, Droop remains [[compendium/rules/conditions#Unconscious\|unconscious]] for `dice:1d10|noform|noparens|avg` (`1d10`) minutes.
@@ -652,8 +628,7 @@ A character who listens at the door with a successful DC 10 Wisdom ([[compendium
 > 
 > Several worn tables and chairs are scattered around this large room. Wooden benches are drawn up against walls decorated with draperies of brown and red, and several ale kegs are propped up and tapped.
 > 
-> Four tough-looking human warriors wearing scarlet cloaks are gathered around one of the tables. A stack of coins and trinkets is heaped upon the tabletop between them.{ #0a5}
-
+> Four tough-looking human warriors wearing scarlet cloaks are gathered around one of the tables. A stack of coins and trinkets is heaped upon the tabletop between them.{ #0a5}
 
 
 Four [[compendium/bestiary/humanoid/redbrand-ruffian-lmop\|Redbrand ruffians]] are drinking and playing knucklebones when the characters enter. The game isn't far from turning acrimonious, as most of them do. The dice are loaded, and the ruffian to which they belong is naturally winning. All four have been drinking heavily, and they are [[compendium/rules/conditions#Poisoned\|poisoned]] (see the appendix in the rulebook for the effects of being [[compendium/rules/conditions#Poisoned\|poisoned]]).
@@ -674,8 +649,7 @@ Faint bubbling and dripping sounds can be heard through either door of this room
 
 > [!readaloud] 
 > 
-> This room appears to be a wizard's workshop. A rat scurries across the floor and takes refuge under a large worktable set up with alembics, retorts, distillation coils, and other alchemical devices, all of it stewing and bubbling away. Bookshelves are crowded with sheaves of parchment and strange-looking tomes.{ #0a9}
-
+> This room appears to be a wizard's workshop. A rat scurries across the floor and takes refuge under a large worktable set up with alembics, retorts, distillation coils, and other alchemical devices, all of it stewing and bubbling away. Bookshelves are crowded with sheaves of parchment and strange-looking tomes.{ #0a9}
 
 
 Iarno has left his rat familiar here to watch for intruders. The rat shares a telepathic bond with its master, and it sends a brief warning message to Iarno as soon as it detects intruders. The rat moves at a speed of 20 feet and has AC 10, 1 hit point, and no effective attacks. If the rat is killed, it disappears.
@@ -698,20 +672,18 @@ Most of the materials in this room have no value, but three small bottles hold r
 
 ## 12. Glasstaff's Quarters
 
-If the characters approach this room through the secret passage from 7, they can surprise the leader of the Redbrandsâ€”Iarno "Glasstaff" Albrek. Otherwise, his rat familiar warns him of any who approach through 11, and he flees before the characters arrive.
+If the characters approach this room through the secret passage from 7, they can surprise the leader of the Redbrands"”Iarno "Glasstaff" Albrek. Otherwise, his rat familiar warns him of any who approach through 11, and he flees before the characters arrive.
 
 > [!readaloud] 
 > 
-> The walls of this bedchamber are covered with drapes of scarlet cloth. The furnishings include a small writing desk with matching chair, a comfortable-looking bed, and a wooden chest at the foot of the bed.{ #0ae}
-
+> The walls of this bedchamber are covered with drapes of scarlet cloth. The furnishings include a small writing desk with matching chair, a comfortable-looking bed, and a wooden chest at the foot of the bed.{ #0ae}
 
 
 If Iarno is [[compendium/rules/conditions#Surprised\|surprised]], add the following paragraph:
 
 > [!readaloud] 
 > 
-> Sitting at the desk is a short, dark-bearded human male in robes, studying a tome. He wears a princely mantle of ermine. A beautiful glass staff leans against his chair, within easy reach.{ #0af}
-
+> Sitting at the desk is a short, dark-bearded human male in robes, studying a tome. He wears a princely mantle of ermine. A beautiful glass staff leans against his chair, within easy reach.{ #0af}
 
 
 If the rat in 11 warns him that trouble is approaching, Iarno the [[compendium/bestiary/humanoid/evil-mage-lmop\|evil mage]] grabs his [[compendium/items/staff-of-defense-lmop\|staff of defense]] and the scrolls in his chest (see the "Treasure" section), and flees through the secret door in the northeast corner of the room. In his haste, Iarno leaves behind a letter from the Black Spider (see the "Developments" section) and neglects to make sure the secret door is closed all the way. Characters gain advantage on ability checks made to find the slightly ajar secret door (see "Advantage and Disadvantage" in the rulebook). For more information on secret doors, see the "General Features" section (page 20).
@@ -749,8 +721,7 @@ Various papers and notes are stacked neatly on the desk, mostly consisting of Ia
 > 
 > Capture them if you can, kill them if you must, but don't allow them to upset our plans. See that any dwarven maps in their possession are delivered to me with haste.
 > 
-> I'm counting on you, Iarno. Don't disappoint me.{ #iarno}
-
+> I'm counting on you, Iarno. Don't disappoint me.{ #iarno}
 
 
 If Iarno is taken into custody, [[compendium/bestiary/npc/sildar-hallwinter-lmop\|Sildar Hallwinter]] arranges to have the wizard incarcerated in the townmaster's hall until he can be safely transported back to Neverwinter. Whether Iarno stands trial for his crimes is beyond the scope of this adventure. The Black Spider is too preoccupied to meddle in the wizard's fate.

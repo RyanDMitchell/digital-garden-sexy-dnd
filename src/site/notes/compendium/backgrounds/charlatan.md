@@ -12,7 +12,7 @@
 
 You have always had a way with people. You know what makes them tick, you can tease out their hearts' desires after a few minutes of conversation, and with a few leading questions you can read like they were children's books. It's a useful talent, and one that you're perfectly willing to use for your advantage
 
-You know what people want and you deliver, or rather, you promise to deliver. Common sense should steer people away from things that sound too good to be true, but common sense seems to be in short supply when you're around. The bottle of pink-colored liquid will surely cure that unseemly rash, this ointmentâ€“nothing more than a bit of fat with a sprinkle of silver dustâ€“can restore youth and vigor, and there's a bridge in the city that just happens to be for sale. These marvels sound implausible, but you can make them sound like the real deal.
+You know what people want and you deliver, or rather, you promise to deliver. Common sense should steer people away from things that sound too good to be true, but common sense seems to be in short supply when you're around. The bottle of pink-colored liquid will surely cure that unseemly rash, this ointment"“nothing more than a bit of fat with a sprinkle of silver dust"“can restore youth and vigor, and there's a bridge in the city that just happens to be for sale. These marvels sound implausible, but you can make them sound like the real deal.
 
 ## Feature: False Identity
 
@@ -58,7 +58,7 @@ Charlatans are colorful characters who conceal their true selves behind the mask
 
 | dice: d6 | Ideal |
 |----------|-------|
-| 1 | Independence. I am a free spiritâ€”no one tells me what to do. (Chaotic) |
+| 1 | Independence. I am a free spirit"”no one tells me what to do. (Chaotic) |
 | 2 | Fairness. I never target people who can't afford to lose a few coins. (Lawful) |
 | 3 | Charity. I distribute the money I acquire to the people who really need it. (Good) |
 | 4 | Creativity. I never run the same con twice. (Chaotic) |
@@ -72,7 +72,7 @@ Charlatans are colorful characters who conceal their true selves behind the mask
 | dice: d6 | Bond |
 |----------|------|
 | 1 | I fleeced the wrong person and must work to ensure that this individual never crosses paths with me or those I care about. |
-| 2 | I owe everything to my mentorâ€”a horrible person who's probably rotting in jail somewhere. |
+| 2 | I owe everything to my mentor"”a horrible person who's probably rotting in jail somewhere. |
 | 3 | Somewhere out there, I have a child who doesn't know me. I'm making the world better for him or her. |
 | 4 | I come from a noble family, and one day I'll reclaim my lands and title from those who stole them from me. |
 | 5 | A powerful person killed someone I love. Some day soon, I'll have my revenge. |
@@ -89,5 +89,6 @@ Charlatans are colorful characters who conceal their true selves behind the mask
 | 3 | I'm convinced that no one could ever fool me the way I fool others. |
 | 4 | I'm too greedy for my own good. I can't resist taking a risk if there's money involved. |
 | 5 | I can't resist swindling people who are more powerful than me. |
-| 6 | I hate to admit it and will hate myself for it, but I'll run and preserve my own hide if the going gets tough. |
-^flaw
+| 6 | I hate to admit it and will hate myself for it, but I'll run and preserve my own hide if the going gets tough. |{ #flaw}
+
+

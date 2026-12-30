@@ -20,7 +20,7 @@ You know the secret patterns and flow to cities and can find passages through th
 
 ## Suggested Characteristics
 
-Urchins are shaped by lives of desperate poverty, for good and for ill. They tend to be driven either by a commitment to the people with whom they shared life on the street or by a burning desire to find a better lifeâ€”and maybe get some payback on all the rich people who treated them badly.
+Urchins are shaped by lives of desperate poverty, for good and for ill. They tend to be driven either by a commitment to the people with whom they shared life on the street or by a burning desire to find a better life"”and maybe get some payback on all the rich people who treated them badly.
 
 `dice: [](urchin.md#^personality-trait)`
 
@@ -45,7 +45,7 @@ Urchins are shaped by lives of desperate poverty, for good and for ill. They ten
 | 2 | Community. We have to take care of each other, because no one else is going to do it. (Lawful) |
 | 3 | Change. The low are lifted up, and the high and mighty are brought down. Change is the nature of things. (Chaotic) |
 | 4 | Retribution. The rich need to be shown what life and death are like in the gutters. (Evil) |
-| 5 | People. I help the people who help meâ€”that's what keeps us alive. (Neutral) |
+| 5 | People. I help the people who help me"”that's what keeps us alive. (Neutral) |
 | 6 | Aspiration. I'm going to prove that I'm worthy of a better life. (Any) |{ #ideal}
 
 
@@ -72,5 +72,6 @@ Urchins are shaped by lives of desperate poverty, for good and for ill. They ten
 | 3 | I will never fully trust anyone other than myself. |
 | 4 | I'd rather kill someone in their sleep than fight fair. |
 | 5 | It's not stealing if I need it more than someone else. |
-| 6 | People who can't take care of themselves get what they deserve. |
-^flaw
+| 6 | People who can't take care of themselves get what they deserve. |{ #flaw}
+
+

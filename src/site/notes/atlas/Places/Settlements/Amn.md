@@ -50,7 +50,7 @@ In the north, Amn extended to the northern edge of the [[atlas/Places/Geography/
 Generally speaking, Amn had few friends, and even [[atlas/Places/Regions & Nations/Tethyr\|Tethyr]], ostensibly Amn's ally, viewed its neighbor's activities with deep concern.
 
 ### Heraldry
-Amnian battle banners usually flown in battles were cut in the shape of a golden keystone. Pennants hung atop fortresses had a long and thin shape of stretched triangles. Banners and pennants had bright red bodies and golden borders with the image of â€œThe Pride of Amnâ€ â€“ the badge that decorated the banners of city gates and was worn by the civic building guards. â€œThe Pride of Amnâ€ remained unchanged through the century that followed the [[atlas/Deities & Religion/Spellplague\|Spellplague]] â€“ a horizontal row of six equally-sized gold circles atop a steel-gray open fanged maw. The circles symbolized the â€œcoins of allâ€ as well as the Council of Six. The coins were featureless, indicating the trade nature of Amn accepting coinage from across the Realms and stressing the anonymity of the Council. The maw was called â€œdaeragâ€ and symbolized Amn devouring its trade adversaries.
+Amnian battle banners usually flown in battles were cut in the shape of a golden keystone. Pennants hung atop fortresses had a long and thin shape of stretched triangles. Banners and pennants had bright red bodies and golden borders with the image of "The Pride of Amn" "“ the badge that decorated the banners of city gates and was worn by the civic building guards. "The Pride of Amn" remained unchanged through the century that followed the [[atlas/Deities & Religion/Spellplague\|Spellplague]] "“ a horizontal row of six equally-sized gold circles atop a steel-gray open fanged maw. The circles symbolized the "coins of all" as well as the Council of Six. The coins were featureless, indicating the trade nature of Amn accepting coinage from across the Realms and stressing the anonymity of the Council. The maw was called "daerag" and symbolized Amn devouring its trade adversaries.
 
 ## Trade
 Money flowed in and out of Amn like no other country. It received a lot of goods from [[atlas/Places/Settlements/Calimshan\|Calimshan]] and [[atlas/Places/Regions & Nations/Tethyr\|Tethyr]] to the south, on their way to the [[atlas/Places/Settlements/Heartlands\|Heartlands]] in the north. It was rivals with [[atlas/Places/Settlements/Waterdeep\|Waterdeep]] and [[atlas/Places/Regions & Nations/Sembia\|Sembia]]. While most often drawing merchants and businessmen, it also attracted adventurers from many lands, even from outside FaerÃ»n. Thanks to its vast wealth and the amount of import that was placed upon smooth and efficient trade, merchant companies, often run by wealthy families or "houses," held a great deal of the power in Amn, so much so that they could compete with more traditional political forces in the country.
@@ -72,15 +72,15 @@ Status could be measured in terms of the location of a person's property, althou
 Another form of demonstrating status was one's attire. Women often wore turbans, with more elaborate and ornate examples showing off higher status, such as gold, silver, or platinum threaded embroidery. Metal-embroidered silk garments were popular amongst all classes and both genders. Vests or cloaks of fur from [[Northwest FaerÃ»n\|the North]] were in fashion, despite the temperate climate. Jewelry could be another show of status. Gem-inlaid precious metal rings were common, and pearls (especially black pearls) were in high demand. Dressing in ornate or fancy garments and jewelry was frowned upon amongst the wealthiest Amnian families, who wore simpler clothing, resorting to other displays of status instead. A common luxury good in Amn was [[atlas/Magic/Items & Artifacts/Rum\|rum]]-tipped [[atlas/Magic/Items & Artifacts/Cigar\|cigar]]s, virtually unknown elsewhere.
 
 Status was measured using a scale of precious metals, from "ore" at the bottom, to "[[atlas/Places/Geography/Mithral\|mithral]]" at the top. Lower ranks were often used as insults, while a higher rank could be used to compliment something or someone. These ranks were as follows:
-- **Ore**â€”the lowest rank. Used to mean filthy or criminal, and strongly insulting.
-- **Bronze**â€”the working class. Could also be used to mean a low-rank imposter.
-- **Copper**â€”acceptable working class.
-- **Steel**â€”best of the working class, or military.
-- **Silver**â€”a rising merchant or one with much potential.
-- **Gold**â€”one whose wealth was inherited, or one who was wealthy without business sense.
-- **Platinum**â€”the head of a mercantile house.
-- **Adamantine**â€”the highest self-made rank.
-- **Mithral**â€”perfection. The highest possible rank.
+- **Ore**"”the lowest rank. Used to mean filthy or criminal, and strongly insulting.
+- **Bronze**"”the working class. Could also be used to mean a low-rank imposter.
+- **Copper**"”acceptable working class.
+- **Steel**"”best of the working class, or military.
+- **Silver**"”a rising merchant or one with much potential.
+- **Gold**"”one whose wealth was inherited, or one who was wealthy without business sense.
+- **Platinum**"”the head of a mercantile house.
+- **Adamantine**"”the highest self-made rank.
+- **Mithral**"”perfection. The highest possible rank.
 
 In general, the richest inhabitants commanded the less wealthy. A recent show of wealth such as a large purchase or high bid could immediately raise a person's status, even above those who were wealthier overall. More emphasis was put on proper business conduct than racial stereotypes, so as long as a potential customer adhered to these rules, it did not matter who they were or where they were from. Even so, Amnians were wary of potential threats to business, so the more wealthy were often accompanied by at least two guards.
 
@@ -151,3 +151,4 @@ Amn, one of FaerÃ»n's youngest nations but also one of its richest, had a brie
 ![A map of Amn, circa 1479 DR|400](https://static.wikia.nocookie.net/forgottenrealms/images/4/42/File:Amn_1479__DR.jpg)
 
 ![|400](https://static.wikia.nocookie.net/forgottenrealms/images/a/ae/File:)
+

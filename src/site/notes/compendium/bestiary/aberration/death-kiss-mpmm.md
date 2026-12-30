@@ -51,7 +51,7 @@ A death kiss lacks the combat finesse and intelligence of a true beholder. In mo
     "name": "Lightning Blood"
 "actions":
   - "desc": "The death kiss makes three Tentacle attacks. Up to three of these attacks\
-      \ can be replaced by Blood Drainâ€”one replacement per tentacle grappling a creature."
+      \ can be replaced by Blood Drain"”one replacement per tentacle grappling a creature."
     "name": "Multiattack"
   - "desc": "*Melee Weapon Attack:* +8 to hit, reach 20 ft., one target. *Hit:* 11\
       \ (2d6 + 4) piercing damage, and the target is [grappled](/compendium/rules/conditions.md#Grappled)\

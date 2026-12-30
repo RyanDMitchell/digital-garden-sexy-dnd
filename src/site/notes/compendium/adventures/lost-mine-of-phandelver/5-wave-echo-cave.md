@@ -55,7 +55,7 @@ Tunnels are 10 feet high unless noted otherwise. Rooms have 20-foot-high ceiling
 
 ### Doors
 
-Unless noted otherwise, all doors are 6 feet tall, 4 feet wide, and made of six-inch-thick cut slabs of stone fitted with iron handles and hinges. The doors are low and wideâ€”perfect for dwarves.
+Unless noted otherwise, all doors are 6 feet tall, 4 feet wide, and made of six-inch-thick cut slabs of stone fitted with iron handles and hinges. The doors are low and wide"”perfect for dwarves.
 
 ### Walls
 
@@ -89,7 +89,7 @@ Whether the characters follow Gundren's map or receive directions to Wave Echo C
 
 > [!readaloud] 
 > 
-> The entrance tunnel leads into a large cavern supported by a natural pillar of rock and containing three stalagmites. In the western part of the cave, behind the column of rock, are three [[compendium/items/bedroll\|bedrolls]] and a heap of ordinary suppliesâ€”sacks of flour, bags of salt, casks of salted meat, lanterns, [[compendium/items/oil-flask\|flasks of lamp oil]], [[compendium/items/miners-pick\|pickaxes]], [[compendium/items/shovel\|shovels]], and other gear. Amid the supplies, you see the body of a dwarf miner, dead for at least a week.
+> The entrance tunnel leads into a large cavern supported by a natural pillar of rock and containing three stalagmites. In the western part of the cave, behind the column of rock, are three [[compendium/items/bedroll\|bedrolls]] and a heap of ordinary supplies"”sacks of flour, bags of salt, casks of salted meat, lanterns, [[compendium/items/oil-flask\|flasks of lamp oil]], [[compendium/items/miners-pick\|pickaxes]], [[compendium/items/shovel\|shovels]], and other gear. Amid the supplies, you see the body of a dwarf miner, dead for at least a week.
 > 
 > The northeastern section of the cavern has collapsed, forming a ten-foot-wide, twenty-foot-deep pit. A sturdy [[compendium/items/hempen-rope-50-feet\|hemp rope]] is tied off around a nearby stalagmite and dangles down the side of the pit, at the bottom of which is a rough-hewn tunnel heading northwest and east.{ #159}
 
@@ -151,7 +151,7 @@ The mine's assayers worked here, weighing and assessing ore samples and paying t
 
 > [!readaloud] 
 > 
-> This chamber was once an office or storeroom of some kind. A large stone counter bisects the room, set with three dusty balance scales made of iron. Cubbyholes carved into the north wall are stuffed with dusty paper scraps. Several long-dead corpsesâ€”gnomes and orcs by their lookâ€”are sprawled across the floor.{ #163}
+> This chamber was once an office or storeroom of some kind. A large stone counter bisects the room, set with three dusty balance scales made of iron. Cubbyholes carved into the north wall are stuffed with dusty paper scraps. Several long-dead corpses"”gnomes and orcs by their look"”are sprawled across the floor.{ #163}
 
 
 
@@ -209,7 +209,7 @@ This cave once served as the banquet room, meeting area, and mead hall for the m
 
 > [!readaloud] 
 > 
-> Steep escarpments divide this large cavern into three sectionsâ€”high ledges at either end, and a lower section in the middle. Carved stone stairs climb up to the ledges. Two large tables stand in the middle section, along with a pair of old braziers. A smaller table stands on the eastern ledge. The skeletal remains of dozens of dead warriorsâ€”dwarves, gnomes, orcs, and ogresâ€”attest to the fierceness of the fighting that took place here long ago.{ #16d}
+> Steep escarpments divide this large cavern into three sections"”high ledges at either end, and a lower section in the middle. Carved stone stairs climb up to the ledges. Two large tables stand in the middle section, along with a pair of old braziers. A smaller table stands on the eastern ledge. The skeletal remains of dozens of dead warriors"”dwarves, gnomes, orcs, and ogres"”attest to the fierceness of the fighting that took place here long ago.{ #16d}
 
 
 
@@ -267,7 +267,7 @@ The largest bugbear carries a pouch containing 15 cp, 13 ep, and a [[compendium/
 
 ## 12. Smelter Cavern
 
-Like the fungi cavern at 8, this chamber poses a serious obstacle that prevents Nezznar from reaching his objectiveâ€”the Forge of Spells (15). The drow is still formulating a plan to get past the undead guardians in this area.
+Like the fungi cavern at 8, this chamber poses a serious obstacle that prevents Nezznar from reaching his objective"”the Forge of Spells (15). The drow is still formulating a plan to get past the undead guardians in this area.
 
 > [!readaloud] 
 > 
@@ -289,7 +289,7 @@ The structural damage and the skeletal remains in this area are evidence of the 
 
 > [!readaloud] 
 > 
-> Glittering minerals in the ceiling of this large cavern catch the light and send it back to create the impression of a starry night sky. Dozens of skeletonsâ€”many crushed under fallen debrisâ€”are scattered across the floor.
+> Glittering minerals in the ceiling of this large cavern catch the light and send it back to create the impression of a starry night sky. Dozens of skeletons"”many crushed under fallen debris"”are scattered across the floor.
 > 
 > The cave is large enough that it contains two freestanding structures. Each of these stone buildings is proportioned for human use, as opposed to the dwarf-sized doorways and furnishings you've seen elsewhere in the mines. Both structures have battered and blackened masonry walls, their double doors cracked and scorched. The cavern is divided by an escarpment, into which a flight of stairs has been cut.
 > 
@@ -307,7 +307,7 @@ The doors leading into this area are cracked, their iron hinges partially melted
 
 > [!readaloud] 
 > 
-> Dust, ash, walls blackened by fire, and heaps of debris beneath the sagging ceiling show that this room was damaged by a destructive blast. The furnishingsâ€”tables, chairs, bookshelves, bedsâ€”are charred or splintered, but otherwise well preserved. A scorched iron chest stands near the foot of one of the beds.{ #17a}
+> Dust, ash, walls blackened by fire, and heaps of debris beneath the sagging ceiling show that this room was damaged by a destructive blast. The furnishings"”tables, chairs, bookshelves, beds"”are charred or splintered, but otherwise well preserved. A scorched iron chest stands near the foot of one of the beds.{ #17a}
 
 
 

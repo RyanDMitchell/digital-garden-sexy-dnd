@@ -13,7 +13,7 @@
 
 A knighthood is among the lowest noble titles in most societies, but it can be a path to higher status. If you wish to be a knight, choose the Retainers feature instead of the Position of Privilege feature. One of your commoner retainers is replaced by a noble who serves as your squire, aiding you in exchange for training on his or her own path to knighthood. Your two remaining retainers might include a groom to care for your horse and a servant who polishes your armor (and even helps you put it on).
 
-As an emblem of chivalry and the ideals of courtly love, you might include among your equipment a banner or other token from a noble lord or lady to whom you have given your heartâ€“in a chaste sort of devotion. (This person could be your bond.)
+As an emblem of chivalry and the ideals of courtly love, you might include among your equipment a banner or other token from a noble lord or lady to whom you have given your heart"“in a chaste sort of devotion. (This person could be your bond.)
 
 ## Variant Noble (Knight)
 
@@ -29,7 +29,7 @@ Your retainers can perform mundane tasks for you, but they do not fight for you,
 
 ## Suggested Characteristics
 
-Nobles are born and raised to a very different lifestyle than most people ever experience, and their personalities reflect that upbringing. A noble title comes with a plethora of bondsâ€”responsibilities to family, to other nobles (including the sovereign), to the people entrusted to the family's care, or even to the title itself. But this responsibility is often a good way to undermine a noble.
+Nobles are born and raised to a very different lifestyle than most people ever experience, and their personalities reflect that upbringing. A noble title comes with a plethora of bonds"”responsibilities to family, to other nobles (including the sovereign), to the people entrusted to the family's care, or even to the title itself. But this responsibility is often a good way to undermine a noble.
 
 `dice: [](noble-knight-variant.md#^personality-trait)`
 
@@ -81,5 +81,6 @@ Nobles are born and raised to a very different lifestyle than most people ever e
 | 3 | I too often hear veiled insults and threats in every word addressed to me, and I'm quick to anger. |
 | 4 | I have an insatiable desire for carnal pleasures. |
 | 5 | In fact, the world does revolve around me. |
-| 6 | By my words and actions, I often bring shame to my family. |
-^flaw
+| 6 | By my words and actions, I often bring shame to my family. |{ #flaw}
+
+

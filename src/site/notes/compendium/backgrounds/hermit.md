@@ -11,7 +11,7 @@
 - **Languages.** One of your choice  
 - **Equipment.** A [[compendium/items/map-or-scroll-case\|scroll case]] stuffed full of notes from your studies or prayers, a winter [[compendium/items/blanket\|blanket]], a set of [[compendium/items/common-clothes\|common clothes]], an [[compendium/items/herbalism-kit\|herbalism kit]], and 5 gp  
 
-You lived in seclusionâ€“either in a sheltered community such as a monastery, or entirely aloneâ€“for a formative part of your life. In your time apart from the clamor of society, you found quiet, solitude, and perhaps some of the answers you were looking for.
+You lived in seclusion"“either in a sheltered community such as a monastery, or entirely alone"“for a formative part of your life. In your time apart from the clamor of society, you found quiet, solitude, and perhaps some of the answers you were looking for.
 
 ## Feature: Discovery
 
@@ -92,5 +92,6 @@ Some hermits are well suited to a life of seclusion, whereas others chafe agains
 | 3 | I am dogmatic in my thoughts and philosophy. |
 | 4 | I let my need to win arguments overshadow friendships and harmony. |
 | 5 | I'd risk too much to uncover a lost bit of knowledge. |
-| 6 | I like keeping secrets and won't share them with anyone. |
-^flaw
+| 6 | I like keeping secrets and won't share them with anyone. |{ #flaw}
+
+

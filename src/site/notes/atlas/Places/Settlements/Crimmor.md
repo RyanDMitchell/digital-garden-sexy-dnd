@@ -29,7 +29,7 @@ Built on the southern shore of the [[atlas/Places/Geography/Alandor River\|Aland
 > *Crimmor, where barge, drover, and wagon are lords, work never ceases, and folks can sleep through din worthy of a siege.*
 > *Crimmor, the beating heart of the haughty Merchants' Domain, bones beneath the striding skin of gold. No man is truly a caravan master, who has not passed through Crimmor.*
 >
-> â€” Extract from *Tales of a City Unsleeping* by Mandivvur Taeruld
+> "” Extract from *Tales of a City Unsleeping* by Mandivvur Taeruld
 
 ## Geography
 ### Trade Routes
@@ -56,9 +56,9 @@ Inside the city no space was dedicated to parks or gardens. To find trees and gr
 Outside of the city gardens produced a variety of goods such as [[atlas/Creatures/Halflings/Apple\|apple]]s and [[atlas/Places/Settlements/Pear\|pear]]s. Some of those gardens were tended by the clergy of [[atlas/Deities & Religion/Chauntea\|Chauntea]].
 
 ### Fauna
-Most domesticated animals inside Crimmor were draft animals â€”mostly [[compendium/items/ox\|ox]]es and [[compendium/items/mule\|mule]]sâ€” as well as riding-[[atlas/Creatures/Elves/Horse\|horse]]s and coach-horses. Those animals wore large [[atlas/Places/Geography/Brass\|brass]] badged stamped with the symbol of the city and graved with their owner's name. The badges were issued by the Thaeldorn and served to prove that the animal belonged to a tax-paying citizen, as visitors were forbidden to bring their own beasts of burden inside the city.
+Most domesticated animals inside Crimmor were draft animals "”mostly [[compendium/items/ox\|ox]]es and [[compendium/items/mule\|mule]]s"” as well as riding-[[atlas/Creatures/Elves/Horse\|horse]]s and coach-horses. Those animals wore large [[atlas/Places/Geography/Brass\|brass]] badged stamped with the symbol of the city and graved with their owner's name. The badges were issued by the Thaeldorn and served to prove that the animal belonged to a tax-paying citizen, as visitors were forbidden to bring their own beasts of burden inside the city.
 
-Crimmans kept few pets, as [[atlas/Places/Geography/Cat\|cat]]s and [[atlas/Creatures/Monsters/Dog\|dog]]s were banned from the cityâ€”except as caged cargoes. As a result [[atlas/Creatures/Monsters/Mouse\|mice]] and [[atlas/Creatures/Monsters/Rat\|rat]]s were plentiful, as were [[atlas/Creatures/Monsters/Snake\|snake]]s and scavenger birds feeding on them. The locals hunted those pests using stones, [[atlas/Magic/Items & Artifacts/Poison\|poison]]s and drowning-traps whenever given a chance.
+Crimmans kept few pets, as [[atlas/Places/Geography/Cat\|cat]]s and [[atlas/Creatures/Monsters/Dog\|dog]]s were banned from the city"”except as caged cargoes. As a result [[atlas/Creatures/Monsters/Mouse\|mice]] and [[atlas/Creatures/Monsters/Rat\|rat]]s were plentiful, as were [[atlas/Creatures/Monsters/Snake\|snake]]s and scavenger birds feeding on them. The locals hunted those pests using stones, [[atlas/Magic/Items & Artifacts/Poison\|poison]]s and drowning-traps whenever given a chance.
 
 ## Government
 ![Mayor Corlyn Braen|400](https://static.wikia.nocookie.net/forgottenrealms/images/0/07/Corlyn_braen.png)
@@ -85,7 +85,7 @@ The Thaeldorn were known for their swift justice: an offender would usually be b
 ### Heraldry
 Two different symbols were used to represent the city:
 - The simplest and most usual one was the [[compendium/items/wagon\|wagon]]-on-barge. It was stamped on the badges signaling animals belonging to tax-payers, and was displayed on the city guard's [[atlas/Magic/Items & Artifacts/Tabard\|tabard]]s.
-- A more complex heraldry figured a thick horizontal blue line on a white background, on which three eight-spoked wagon wheels were centeredâ€”the central one overlapping the outer two. The blue bar represented the river, whereas the overlapping wheels represented caravan trade.
+- A more complex heraldry figured a thick horizontal blue line on a white background, on which three eight-spoked wagon wheels were centered"”the central one overlapping the outer two. The blue bar represented the river, whereas the overlapping wheels represented caravan trade.
 
 ## Trade
 Being a corner of the trading routes between [[atlas/Places/Settlements/Amn\|Amn]] and the [[atlas/Places/Regions & Nations/Sword Coast North\|Sword Coast North]], Crimmor had a vibrant economy revolving around trade goods and the people moving them. The city housed five major guilds representing dockhands and drovers, as well as other trades supporting them.
@@ -131,7 +131,7 @@ Crimmans gave gaudy outfits less importance as a status symbol as other Amnians.
 ### Religion
 The main worship in Crimmor was dedicated to [[atlas/Deities & Religion/Chauntea\|Chauntea]], [[atlas/Deities & Religion/Lliira\|Lliira]], [[atlas/Deities & Religion/Milil\|Milil]] and [[atlas/Deities & Religion/Sune\|Sune]]. In addition, [[atlas/Deities & Religion/Waukeen\|Waukeen]] played an important part in the life of all Amnians. The town also housed a shrine dedicated to many deities.
 
-Deceased in Crimmor were celebrated by day long remembrance feasts held in their homes. Wealthy people were inhumated in the crypts of Silent Hill south-west of the city, reachable by following the [[atlas/Places/Roads & Paths/Orc Road\|Orc road]]. The bodies of regular citizens were washed and shaved, then taken east of the city on dedicated wagons to be cremated by [[compendium/classes/cleric\|priest]]sâ€”as for their hairs, they were sold for use in wigs and as stuffing.
+Deceased in Crimmor were celebrated by day long remembrance feasts held in their homes. Wealthy people were inhumated in the crypts of Silent Hill south-west of the city, reachable by following the [[atlas/Places/Roads & Paths/Orc Road\|Orc road]]. The bodies of regular citizens were washed and shaved, then taken east of the city on dedicated wagons to be cremated by [[compendium/classes/cleric\|priest]]s"”as for their hairs, they were sold for use in wigs and as stuffing.
 
 ### Prostitution
 While ladies of coin weren't proposing their services in the streets, the trade was still alive in the city. Hostesses of some clubs offered more than drinks, [[atlas/Places/Settlements/Prostitution\|prostitute]]s looked for business in the [[atlas/Places/Buildings/Tymoran Trails\|Tymoran Trails]] inn, and a couple brothels masquerading as boarding houses offered room visits from "house girls" for an extra fee.
@@ -159,7 +159,7 @@ While buildings were made from gray stone, they were stained brown until about  
 Many building sported several small balconies, high enough to not be a nuisance to loaded wagons. The facades were decorated with carved "ardragons", mythical mock-dragons with impossibly thin and long bodies that curled around windows and other wall features. Signs were hung on building walls to give various indications, from advertising sales in shops to giving indications to wagon drovers.
 
 ### Water Supply
-Citizens knew better than drinking from the river, as its waters would cause people to feel sick for a whileâ€”especially visitors which weren't used to it.
+Citizens knew better than drinking from the river, as its waters would cause people to feel sick for a while"”especially visitors which weren't used to it.
 
 Instead, the city was supplied with drinkable water through a midair pipe connecting to an abundant spring on the nearby Crytrapper Hill. The pipe ended on a wall-tower, where a series of pipes running along the city walls distributed it across the city. Almost every buildings were connected to this flow, and water was accessible through spigots, pumps and cisterns.
 
@@ -274,7 +274,7 @@ Five [[atlas/Places/Settlements/Guild\|guild]]s controlled the major trades in C
 ![Symbol of the Shadow Thieves.|400](https://static.wikia.nocookie.net/forgottenrealms/images/5/5d/Shadow_thieves_symbol.png)
 > Usually highly secretive, the most powerful Amnian thieves' guild was openly present in Crimmor, which it had declared a theft-free zone. The guild maintained this policy strictly, taking measures against visiting thieves and amateurs, and exposing thieves trying to sell ill-gotten gains inside the city walls. The protection offered by the Shadow Thieves extended outside city walls as well, including the warehouses to the east and the estates of the wealthy to the west.
 It was said that the origin of this peculiar arrangement came from a debt high-ranking Shadow Thieves members owed to the [[atlas/Organizations/Crytrapper\|Crytrapper]] family, who provided them alibis and protection when they were caught red-handed.  The guild was so close to the Crytrappers that some of the family's secret warehouses were used to store contraband or guild members.
-The guild also ensured that no one would counterfeit the badges used on draft animals, by letting it known that every false badge would be worth one fingerâ€”severed from the user.
+The guild also ensured that no one would counterfeit the badges used on draft animals, by letting it known that every false badge would be worth one finger"”severed from the user.
 
 ### Nobility
 Three major noble families held influence over Crimmor. They were collectively referred to as the *grand families* by the townsfolk. Other families were present in the city but deferred to the aforementioned grand families.
@@ -334,3 +334,4 @@ Three major noble families held influence over Crimmor. They were collectively r
 ![|400](https://static.wikia.nocookie.net/forgottenrealms/images/2/20/Crimmor_scan.png)
 
 ![A map of Crimmor.|400](https://static.wikia.nocookie.net/forgottenrealms/images/c/c5/CrimmorIA.png)
+

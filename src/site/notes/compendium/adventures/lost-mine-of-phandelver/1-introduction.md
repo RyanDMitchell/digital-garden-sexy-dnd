@@ -11,7 +11,7 @@ The smaller book that accompanies this one (hereafter called "the rulebook") con
 
 ## Running the Adventure
 
-Lost Mine of Phandelver is an adventure for four to five characters of 1st level. During the course of the adventure, the characters will advance to 5th level. The adventure is set a short distance from the city of Neverwinter in the Sword Coast region of the Forgotten Realms setting. The Sword Coast is part of the Northâ€”a vast realm of free settlements surrounded by wilderness and adventure. You don't need to be a Forgotten Realms expert to run the adventure; everything you need to know about the setting is contained in this book.
+Lost Mine of Phandelver is an adventure for four to five characters of 1st level. During the course of the adventure, the characters will advance to 5th level. The adventure is set a short distance from the city of Neverwinter in the Sword Coast region of the Forgotten Realms setting. The Sword Coast is part of the North"”a vast realm of free settlements surrounded by wilderness and adventure. You don't need to be a Forgotten Realms expert to run the adventure; everything you need to know about the setting is contained in this book.
 
 If this is your first time running a D&D adventure, read "The Dungeon Master" section; it will help you better understand your role and responsibilities.
 
@@ -31,7 +31,7 @@ Who should be the DM for your gaming group? Whoever wants to be! The person who 
 
 Although the DM controls the monsters and villains in the adventure, the relationship between the players and the DM isn't adversarial. The DM's job is to challenge the characters with interesting encounters and tests, keep the game moving, and apply the rules fairly.
 
-The most important thing to remember about being a good DM is that the rules are a tool to help you have a good time. The rules aren't in charge. You're the DMâ€”you're in charge of the game. Guide the play experience and the use of the rules so that everybody has fun.
+The most important thing to remember about being a good DM is that the rules are a tool to help you have a good time. The rules aren't in charge. You're the DM"”you're in charge of the game. Guide the play experience and the use of the rules so that everybody has fun.
 
 Many players of Dungeons & Dragons find that being the DM is the best part of the game. With the information in this adventure, you'll be prepared to take on that role for your group.
 
@@ -45,8 +45,7 @@ Many players of Dungeons & Dragons find that being the DM is the best part of th
 > - **Be consistent.** If you decide that a rule works a certain way in one session, make sure it works that way the next time it comes into play.  
 > - **Make sure everyone is involved.** Ensure every character has a chance to shine. If some players are reluctant to speak up, remember to ask them what their characters are doing.  
 > - **Be fair.** Use your powers as Dungeon Master only for good. Treat the rules and the players in a fair and impartial manner.  
-> - **Pay attention.** Make sure you look around the table occasionally to see if the game is going well. If everyone seems to be having fun, relax and keep going. If the fun is waning, it might be time for a break, or you can try to liven things up.  { #rules-to-game-by}
-
+> - **Pay attention.** Make sure you look around the table occasionally to see if the game is going well. If everyone seems to be having fun, relax and keep going. If the fun is waning, it might be time for a break, or you can try to liven things up.  { #rules-to-game-by}
 
 
 ### Improvising Ability Checks
@@ -65,7 +64,7 @@ Use the descriptions of the ability scores and their associated skills in the ru
 - **Moderate (DC 15)**. A moderate task requires a slightly higher level of competence to accomplish. A character with a combination of natural aptitude and specialized training can accomplish a moderate task more often than not.  
 - **Hard (DC 20)**. Hard tasks include any effort that is beyond the capabilities of most people without aid or exceptional ability.  
 
-Even with aptitude and training, a character needs some amount of luckâ€”or a lot of specialized trainingâ€”to pull off a hard task.
+Even with aptitude and training, a character needs some amount of luck"”or a lot of specialized training"”to pull off a hard task.
 
 The outcome of a successful check is usually easy to determine: the character succeeds at whatever he or she set out to accomplish, within reason. It's usually equally easy to figure out what happens when a character fails a check: the character simply doesn't succeed.
 
@@ -81,7 +80,7 @@ The adventure uses terms that might be unfamiliar to you. A few of these terms a
 
 **Stat Block.** Any monster or NPC that is likely to be involved in combat requires game statistics so that the DM can run it effectively. These statistics are presented in a format called a statistics block, or stat block. You'll find the stat blocks needed for this adventure in appendix B.
 
-**Tenday.** In the Forgotten Realms, a week is ten days long and called a tenday. Each month consists of three tendaysâ€”thirty days total.
+**Tenday.** In the Forgotten Realms, a week is ten days long and called a tenday. Each month consists of three tendays"”thirty days total.
 
 ### Magic Items and Monsters
 
@@ -98,8 +97,7 @@ The following abbreviations are used in this adventure:
 | DC = Difficulty Class | XP = experience points |
 | gp = gold piece(s) | pp = platinum piece(s) |
 | sp = silver piece(s) | ep = electrum piece(s) |
-| cp = copper piece(s) | - |{ #abbreviation-abbreviation}
-
+| cp = copper piece(s) | - |{ #abbreviation-abbreviation}
 
 
 ## Background
@@ -108,7 +106,7 @@ More than five hundred years ago, clans of dwarves and gnomes made an agreement 
 
 A powerful force of orcs reinforced by evil mercenary wizards attacked Wave Echo Cave to seize its riches and magic treasures. Human wizards fought alongside their dwarf and gnome allies to defend the Forge of Spells, and the ensuing spell battle destroyed much of the cavern. Few survived the cave-ins and tremors, and the location of Wave Echo Cave was lost.
 
-For centuries, rumors of buried riches have attracted treasure seekers and opportunists to the area around Phandalin, but no one has ever succeeded in locating the lost mine. In recent years, people have resettled the area. Phandalin is now a rough-and-tumble frontier town. More important, the Rockseeker brothersâ€”a trio of dwarvesâ€”have discovered the entrance to Wave Echo Cave, and they intend to reopen the mines.
+For centuries, rumors of buried riches have attracted treasure seekers and opportunists to the area around Phandalin, but no one has ever succeeded in locating the lost mine. In recent years, people have resettled the area. Phandalin is now a rough-and-tumble frontier town. More important, the Rockseeker brothers"”a trio of dwarves"”have discovered the entrance to Wave Echo Cave, and they intend to reopen the mines.
 
 Unfortunately for the Rockseekers, they are not the only ones interested in Wave Echo Cave. A mysterious villain known as the Black Spider controls a network of bandit gangs and goblin tribes in the area, and his agents have followed the Rockseekers to their prize. Now the Black Spider wants Wave Echo Cave for himself, and he is taking steps to make sure no one else knows where it is.
 
@@ -116,13 +114,13 @@ Unfortunately for the Rockseekers, they are not the only ones interested in Wave
 
 Lost Mine of Phandelver is divided into four parts. In part 1, "Goblin Arrows," the adventurers are on the road to the town of Phandalin when they stumble into a goblin ambush. They discover that the goblins (who belong to the Cragmaw tribe) have captured their dwarf friend [[compendium/bestiary/npc/gundren-rockseeker-lmop\|Gundren Rockseeker]] and his escort, a human warrior named [[compendium/bestiary/npc/sildar-hallwinter-lmop\|Sildar Hallwinter]]. The characters must deal with the ambushers and then follow their trail back to the goblins' hideout. They rescue Sildar and learn from him that Gundren and his brothers discovered a famous lost mine. Sildar knows only that Gundren and his map have been taken to somewhere called "Cragmaw Castle."
 
-In part 2, "Phandalin," the characters arrive in Phandalin to find it terrorized by the Redbrands, a gang of miscreants led by a mysterious figure called Glasstaff. A number of interesting NPCs can also be found in Phandalin, laying the hooks for short adventures in part 3. The Redbrands try to run the characters out of town, so the characters return the favor and storm the Redbrand lair. In a hidden stronghold beneath an old manor, they find that Iarno "Glasstaff" Albrek, the leader of the Redbrands, is taking his orders from someone called the Black Spiderâ€”and that the Black Spider wants the adventurers out of the picture.
+In part 2, "Phandalin," the characters arrive in Phandalin to find it terrorized by the Redbrands, a gang of miscreants led by a mysterious figure called Glasstaff. A number of interesting NPCs can also be found in Phandalin, laying the hooks for short adventures in part 3. The Redbrands try to run the characters out of town, so the characters return the favor and storm the Redbrand lair. In a hidden stronghold beneath an old manor, they find that Iarno "Glasstaff" Albrek, the leader of the Redbrands, is taking his orders from someone called the Black Spider"”and that the Black Spider wants the adventurers out of the picture.
 
 Part 3, "The Spider's Web," provides the characters with several short adventures in the region around Phandalin as they search for more information about the Black Spider and the dwarves' lost mine. The clues the characters picked up in Phandalin can lead them to spy on a mysterious wizard at the ruins of Old Owl Well, seek the advice of a dangerous banshee, oust a band of orcs lurking at Wyvern Tor, and investigate the ruins of the town of Thundertree.
 
 Several of these leads point to Cragmaw Castle, which is the stronghold of King Grol, leader of the Cragmaw goblins. Here the characters discover that the Black Spider is a drow adventurer named Nezznar, and that the Cragmaw goblins work for him (drow are elves who hail from a realm deep underground). More importantly, they recover [[compendium/bestiary/npc/gundren-rockseeker-lmop\|Gundren Rockseeker]]'s map to the lost mine, or learn the mine's location from one of the other leads they unearth during part 3.
 
-Following the map or the directions to the lost mine brings the characters to part 4, "Wave Echo Cave." That lost underground complex is now overrun by undead and strange monsters. [[compendium/bestiary/npc/nezznar-the-black-spider-lmop\|Nezznar the Black Spider]] is there with his loyal followers, exploring the mines and searching for the legendary Forge of Spells. The adventurers have the opportunity to avenge [[compendium/bestiary/npc/gundren-rockseeker-lmop\|Gundren Rockseeker]], to ensure the prosperity and security of Phandalin by clearing the rich mine of its monsters, and to put an end to the troublemaking of the Black Spiderâ€”if they can survive the dangers of the Lost Mine of Phandelver.
+Following the map or the directions to the lost mine brings the characters to part 4, "Wave Echo Cave." That lost underground complex is now overrun by undead and strange monsters. [[compendium/bestiary/npc/nezznar-the-black-spider-lmop\|Nezznar the Black Spider]] is there with his loyal followers, exploring the mines and searching for the legendary Forge of Spells. The adventurers have the opportunity to avenge [[compendium/bestiary/npc/gundren-rockseeker-lmop\|Gundren Rockseeker]], to ensure the prosperity and security of Phandalin by clearing the rich mine of its monsters, and to put an end to the troublemaking of the Black Spider"”if they can survive the dangers of the Lost Mine of Phandelver.
 
 ## Adventure Hook
 
@@ -136,12 +134,11 @@ The characters are in the city of Neverwinter when their dwarf patron and friend
 > 
 > One of the things that you can do as the DM is reward players for roleplaying their characters well.
 > 
-> Each of the characters included in this set has two personality traits (one positive and one negative), an ideal, a bond, and a flaw. These elements can make the character easier and more fun to roleplay. Personality traits provide a glimpse into the character's likes, dislikes, accomplishments, fears, attitude, or mannerisms. An ideal is something that the character believes in or strives for above all else. A character's bond represents a connection to a person, place, or event in the worldâ€”someone the character cares about, a place the holds a special connection, or a treasured possession. A flaw is a characteristic that someone else can exploit to bring the character to ruin or cause the character to act against his or her best interests.
+> Each of the characters included in this set has two personality traits (one positive and one negative), an ideal, a bond, and a flaw. These elements can make the character easier and more fun to roleplay. Personality traits provide a glimpse into the character's likes, dislikes, accomplishments, fears, attitude, or mannerisms. An ideal is something that the character believes in or strives for above all else. A character's bond represents a connection to a person, place, or event in the world"”someone the character cares about, a place the holds a special connection, or a treasured possession. A flaw is a characteristic that someone else can exploit to bring the character to ruin or cause the character to act against his or her best interests.
 > 
 > When a player roleplays a negative personality trait or gives in to the drawbacks presented by a bond or flaw, you can give that player one inspiration as a reward. A player with inspiration can use it in a situation where his or her character's personality traits, ideal, or bond relate to what's happening. Spending inspiration gives the character advantage on one ability check, attack roll, or saving throw.
 > 
-> A character can have only one inspiration at a time.{ #roleplaying-and-inspiration}
-
+> A character can have only one inspiration at a time.{ #roleplaying-and-inspiration}
 
 
 ## The Forgotten Realms

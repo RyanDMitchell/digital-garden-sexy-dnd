@@ -37,14 +37,14 @@ To determine the nature of your scholarly training, roll a d8 or choose from the
 
 ## Suggested Characteristics
 
-Sages are defined by their extensive studies, and their characteristics reflect this life of study. Devoted to scholarly pursuits, a sage values knowledge highlyâ€”sometimes in its own right, sometimes as a means toward other ideals.
+Sages are defined by their extensive studies, and their characteristics reflect this life of study. Devoted to scholarly pursuits, a sage values knowledge highly"”sometimes in its own right, sometimes as a means toward other ideals.
 
 `dice: [](sage.md#^personality-trait)`
 
 | dice: d8 | Personality Trait |
 |----------|-------------------|
 | 1 | I use polysyllabic words that convey the impression of great erudition. |
-| 2 | I've read every book in the world's greatest librariesâ€”or I like to boast that I have. |
+| 2 | I've read every book in the world's greatest libraries"”or I like to boast that I have. |
 | 3 | I'm used to helping out those who aren't as smart as I am, and I patiently explain anything and everything to others. |
 | 4 | There's nothing I like more than a good mystery. |
 | 5 | I'm willing to listen to every side of an argument before I make my own judgment. |
@@ -89,5 +89,6 @@ Sages are defined by their extensive studies, and their characteristics reflect 
 | 3 | Unlocking an ancient mystery is worth the price of a civilization. |
 | 4 | I overlook obvious solutions in favor of complicated ones. |
 | 5 | I speak without really thinking through my words, invariably insulting others. |
-| 6 | I can't keep a secret to save my life, or anyone else's. |
-^flaw
+| 6 | I can't keep a secret to save my life, or anyone else's. |{ #flaw}
+
+

@@ -5,7 +5,7 @@
 # Appendix A: Magic Items
 *Source: Lost Mine of Phandelver, p. 52* 
 
-A magic item is a wondrous treasure that adventurers find in a monster's hoard, in a trap-riddled dungeon, or in the possession of a slain foe. Every adventure holds the promiseâ€”but not a guaranteeâ€”of finding one or more magic items, and part of the fun of exploring a dungeon is the thrill of unearthing an item found nowhere else.
+A magic item is a wondrous treasure that adventurers find in a monster's hoard, in a trap-riddled dungeon, or in the possession of a slain foe. Every adventure holds the promise"”but not a guarantee"”of finding one or more magic items, and part of the fun of exploring a dungeon is the thrill of unearthing an item found nowhere else.
 
 ## Using a Magic Item
 

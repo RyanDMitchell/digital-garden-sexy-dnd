@@ -87,7 +87,7 @@ Some slaadi can transform into the humanoid creatures from which they were origi
     "name": "Bite"
   - "desc": "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 7 (1d8\
       \ + 3) piercing damage. If the target is a humanoid, it must succeed on a DC\
-      \ 14 Constitution saving throw or be infected with a diseaseâ€”a minuscule slaad\
+      \ 14 Constitution saving throw or be infected with a disease"”a minuscule slaad\
       \ egg.\n\nA humanoid host can carry only one slaad egg to term at a time. Over\
       \ three months, the egg moves to the chest cavity, gestates, and forms a [slaad\
       \ tadpole](compendium/bestiary/aberration/slaad-tadpole.md). In the 24-hour\

@@ -54,13 +54,13 @@ Guilds are generally found in cities large enough to support several artisans pr
 
 ## Suggested Characteristics
 
-Guild artisans are among the most ordinary people in the worldâ€”until they set down their tools and take up an adventuring career. They understand the value of hard work and the importance of community, but they're vulnerable to sins of greed and covetousness.
+Guild artisans are among the most ordinary people in the world"”until they set down their tools and take up an adventuring career. They understand the value of hard work and the importance of community, but they're vulnerable to sins of greed and covetousness.
 
 `dice: [](guild-artisan-guild-merchant-variant.md#^personality-trait)`
 
 | dice: d8 | Personality Trait |
 |----------|-------------------|
-| 1 | I believe that anything worth doing is worth doing right. I can't help itâ€”I'm a perfectionist. |
+| 1 | I believe that anything worth doing is worth doing right. I can't help it"”I'm a perfectionist. |
 | 2 | I'm a snob who looks down on those who can't appreciate fine art. |
 | 3 | I always want to know how things work and what makes people tick. |
 | 4 | I'm full of witty aphorisms and have a proverb for every occasion. |
@@ -104,7 +104,8 @@ Guild artisans are among the most ordinary people in the worldâ€”until they
 | 1 | I'll do anything to get my hands on something rare or priceless. |
 | 2 | I'm quick to assume that someone is trying to cheat me. |
 | 3 | No one must ever learn that I once stole money from guild coffers. |
-| 4 | I'm never satisfied with what I haveâ€”I always want more. |
+| 4 | I'm never satisfied with what I have"”I always want more. |
 | 5 | I would kill to acquire a noble title. |
-| 6 | I'm horribly jealous of anyone who can outshine my handiwork. Everywhere I go, I'm surrounded by rivals. |
-^flaw
+| 6 | I'm horribly jealous of anyone who can outshine my handiwork. Everywhere I go, I'm surrounded by rivals. |{ #flaw}
+
+
